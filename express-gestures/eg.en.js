@@ -10,7 +10,7 @@ window.SSCG_EN = {
   'hero.sig': 'An app by',
   'hero.cta': 'Download for Mac',
   'hero.more': 'How to install',
-  'hero.meta': 'Free · Version 1.0.3 · macOS 14 Sonoma or later · signed and notarized by Apple',
+  'hero.meta': 'Free · Version 1.0.4 · macOS 14 Sonoma or later · signed and notarized by Apple',
   'pad.a0': 'Middle click',
 
   'tp.t': 'Trackpad',
@@ -35,6 +35,7 @@ window.SSCG_EN = {
   'kb.at': 'Types @. Optional, off by default.',
   'kb.f5': '<kbd>F5</kbd> in the browser',
   'kb.f5p': 'Reloads the page.',
+  'kb.dl': 'Copies your last downloaded file (the file, not the path) to paste with <kbd>⌘</kbd> <kbd>V</kbd> in a chat, an email or a folder. You choose the folder in the settings. If you use Rectangle or Magnet, it is their “first third” shortcut: turn it off in Settings › Keyboard › Other.',
   'kb.esc': '<kbd>Esc</kbd> on an alert',
   'kb.escp': 'Presses Ignore, Cancel or Not Now on alerts that ignore Esc, like “quit unexpectedly”.',
   'kb.caps': '<kbd>⇪</kbd> Caps Lock',
