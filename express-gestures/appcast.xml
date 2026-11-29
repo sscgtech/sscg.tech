@@ -3,6 +3,20 @@
     <channel>
         <title>Express Gestures</title>
         <item>
+            <title>1.0.4</title>
+            <pubDate>Sun, 29 Nov 2026 16:37:29 -0300</pubDate>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://sscg.tech/express-gestures/descargas/Express-Gestures-1.0.4.html</sparkle:releaseNotesLink>
+            <enclosure url="https://sscg.tech/express-gestures/descargas/Express-Gestures-1.0.4.zip" length="1993307" type="application/octet-stream" sparkle:edSignature="quFe44yg76JEFX6RRI66uqmv0B62+Cw1I1wDti1+2nN9QToA7F3z5hzP8nKQDOXYB2uanJaTziVDlGweb6OUCw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://sscg.tech/express-gestures/descargas/Express%20Gestures9-4.delta" sparkle:deltaFrom="4" length="79766" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Kq05TnMXDTkWOp4mO9+ZlkIujZeUomioGlP7710B3LBgLBoIZJtbQegu6CbmsCHt7ssPa/cirQDw3r8PK6/iAw=="/>
+                <enclosure url="https://sscg.tech/express-gestures/descargas/Express%20Gestures9-3.delta" sparkle:deltaFrom="3" length="224806" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="TNwUJ76OSuc7TtJ8yDu4K8fmcrmiaITHHDancZQospJnTYPFSM37UJmBCiUIJuK/5LERDTzHmJylfBftj2svDQ=="/>
+                <enclosure url="https://sscg.tech/express-gestures/descargas/Express%20Gestures9-2.delta" sparkle:deltaFrom="2" length="238730" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="fLNnp4XK5A73TbEdqwQ7cLyPrU0yg7XDy/aBdHZbL3udMFywXjrzXs/armI7ynadnj+oogxXuuYEWk3Omlg8Cw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.3</title>
             <pubDate>Thu, 26 Nov 2026 09:47:57 -0300</pubDate>
             <sparkle:version>4</sparkle:version>
@@ -25,17 +39,6 @@
             <sparkle:deltas>
                 <enclosure url="https://sscg.tech/express-gestures/descargas/Express%20Gestures3-2.delta" sparkle:deltaFrom="2" length="69846" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8r71E8WaqTG6Caci7SRHTC8F/P/tmRpxmhC3Abt4SUbm9SCBf4c9A0RI4eKpv04BCmKzrmm56VFJdDgEtRPUCA=="/>
                 <enclosure url="https://sscg.tech/express-gestures/descargas/Express%20Gestures3-1.delta" sparkle:deltaFrom="1" length="69018" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LW6XQUxtQAoRycYCTaXmtQI7uIeh8uCgNIsbWgVLtpNaz3yYfr8gBpwCwMd6Gc2wNxHbnWOC/6gmfmzhcxOsAw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0.1</title>
-            <pubDate>Tue, 03 Nov 2026 21:35:08 -0300</pubDate>
-            <sparkle:version>2</sparkle:version>
-            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://sscg.tech/express-gestures/descargas/Express-Gestures-1.0.1.zip" length="1774461" type="application/octet-stream" sparkle:edSignature="/tnu5cEYRrA9x/8fbMLXafFYwv9Q/Tp9TdErLJToyfIzjycIk2P7+Ta2zCMXyklINfJciIWpU1w1P/HmM5i9AA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://sscg.tech/express-gestures/descargas/Express%20Gestures2-1.delta" sparkle:deltaFrom="1" length="11402" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="X25v5ASjsHQBhXBPmS0CYRwMiYJiHzyuN4Ff6hwgnARCF2GpF3+MnxXMapxom5lRVdiO+JCvLcO8qX8xTsFKAQ=="/>
             </sparkle:deltas>
         </item>
     </channel>
