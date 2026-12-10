@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SSCG · Apps para iPhone, Apple Watch y Mac</title>
-<meta name="description" content="SSCG hace apps para iPhone, Apple Watch y Mac que se usan en movimiento: entrenando, navegando el Delta, esquiando o de viaje.">
+<meta name="description" content="SSCG hace apps para iPhone, Apple Watch y Mac: Delta Maps y Marea Delta para el Delta del Paraná, Lapso y ROPE LAB para entrenar, Colonia Viajes para viajar con amigos y Express Gestures para Mac.">
+<link rel="canonical" href="https://sscg.tech/">
 <meta name="theme-color" content="#000000">
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="assets/marca/sscg-icono-oscuro.svg">
@@ -18,6 +19,85 @@
 <link rel="stylesheet" href="assets/stage.css">
 <link rel="stylesheet" href="assets/lapso-ip.css">
 <link rel="stylesheet" href="home.css">
+<!-- seo:inicio -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "name": "SSCG",
+   "url": "https://sscg.tech/",
+   "email": "sscg.tech@gmail.com",
+   "logo": "https://sscg.tech/assets/marca/sscg-icono-oscuro-1024.png",
+   "@id": "https://sscg.tech/#org",
+   "description": "SSCG hace apps para iPhone, Apple Watch y Mac que se usan en movimiento: entrenando, navegando el Delta del Paraná, esquiando o de viaje."
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://sscg.tech/#web",
+   "url": "https://sscg.tech/",
+   "name": "SSCG",
+   "publisher": {
+    "@id": "https://sscg.tech/#org"
+   },
+   "inLanguage": [
+    "es",
+    "en"
+   ]
+  },
+  {
+   "@type": "ItemList",
+   "name": "Apps de SSCG",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "url": "https://sscg.tech/deltamaps/",
+     "name": "Delta Maps"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "url": "https://sscg.tech/marea/",
+     "name": "Marea Delta"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "url": "https://sscg.tech/lapso/",
+     "name": "Lapso"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "url": "https://sscg.tech/ropelab/",
+     "name": "ROPE LAB"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "url": "https://sscg.tech/suplemento/",
+     "name": "Mi Suplemento"
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "url": "https://sscg.tech/colonia-viajes/",
+     "name": "Colonia Viajes"
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "url": "https://sscg.tech/express-gestures/",
+     "name": "Express Gestures"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:fin -->
 </head>
 <body>
 
@@ -112,7 +192,8 @@
       <h3 class="tile__name">ROPE LAB</h3>
       <p class="tile__line" data-i18n="rope.l">Saltá y olvidate de contar: el reloj y tus AirPods Pro llevan la cuenta por vos.</p>
       <div class="tile__links">
-        <a class="btn btn--small" href="https://testflight.apple.com/join/TWabWFtB" data-i18n="try">Probar en TestFlight</a>
+        <a class="btn btn--small" href="ropelab/" data-i18n="more">Más información</a>
+<a class="tlink" href="https://apps.apple.com/app/id6829074442" data-i18n="store">Descargar en la App Store</a>
       </div>
     </div>
     <div class="vis v-rope" data-ui aria-hidden="true">
@@ -155,7 +236,7 @@
         <img class="tile__icon" src="assets/apps/deltamaps.png" alt="" width="512" height="512">
         <h3 class="tile__name">Delta Maps</h3>
         <p class="tile__line" data-i18n="maps.l">Ríos, arroyos y muelles del Delta del Paraná, cómo llegar en lancha y avisos de giro en tu Apple Watch.</p>
-        <div class="tile__links"><a class="tlink" href="deltamaps/" data-i18n="more">Más información</a></div>
+        <div class="tile__links"><a class="tlink" href="deltamaps/" data-i18n="more">Más información</a> <a class="tlink" href="https://apps.apple.com/app/id6829074705" data-i18n="store">Descargar en la App Store</a></div>
       </div>
       <div class="vis v-maps" data-ui aria-hidden="true">
         <svg class="mp-svg" viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice">
@@ -199,7 +280,7 @@
         <img class="tile__icon" src="assets/apps/colonia.png" alt="" width="512" height="512">
         <h3 class="tile__name">Colonia Viajes</h3>
         <p class="tile__line" data-i18n="col.l">Mapa, chat, gastos, fotos, agenda y juegos del viaje, todo en un lugar para el grupo.</p>
-        <div class="tile__links"><a class="tlink" href="https://apps.apple.com/app/id6829540497" data-i18n="store">Descargar en la App Store</a></div>
+        <div class="tile__links"><a class="tlink" href="colonia-viajes/" data-i18n="more">Más información</a> <a class="tlink" href="https://apps.apple.com/app/id6829540497" data-i18n="store">Descargar en la App Store</a></div>
       </div>
       <div class="vis v-colonia" data-ui aria-hidden="true">
         <div class="cl-chat">
@@ -217,7 +298,7 @@
         <img class="tile__icon" src="assets/apps/suplemento.png" alt="" width="512" height="512">
         <h3 class="tile__name">Mi Suplemento</h3>
         <p class="tile__line" data-i18n="supl.l">Armá tu plan de suplementos y recibí un aviso a la hora de cada toma.</p>
-        <div class="tile__links"><a class="tlink" href="https://apps.apple.com/app/id6829074721" data-i18n="store">Descargar en la App Store</a></div>
+        <div class="tile__links"><a class="tlink" href="suplemento/" data-i18n="more">Más información</a> <a class="tlink" href="https://apps.apple.com/app/id6829074721" data-i18n="store">Descargar en la App Store</a></div>
       </div>
       <div class="vis v-supl" data-ui aria-hidden="true">
         <div class="sp-ring"><svg viewBox="0 0 100 100"><circle class="sp-bg" cx="50" cy="50" r="42" /><circle class="sp-fg" cx="50" cy="50" r="42" /></svg><b class="sp-n">0/4</b><span data-i18n="supl.today">HOY</span></div>
