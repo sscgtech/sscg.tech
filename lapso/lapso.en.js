@@ -4,9 +4,9 @@ window.SSCG_EN = {
   'nav.reloj': 'Apple Watch',
   'nav.rutina': 'Your routine',
   'nav.faq': 'Questions',
-  'nav.cta': 'Try it',
+  'nav.cta': 'Download',
   'hero.lead': 'An interval timer for iPhone and Apple Watch. The number as big as it gets, one colour for each moment and one rectangle for every second.',
-  'hero.cta': 'Try it free on TestFlight',
+  'hero.cta': 'Download on the App Store · 30 days free',
   'hero.more': 'See how it works',
   'hero.sig': 'An app by',
 
@@ -86,13 +86,13 @@ window.SSCG_EN = {
 
   'c.l1': 'Try it',
   'c.l2': 'today?',
-  'c.b1': 'Try on TestFlight',
+  'c.b1': 'Download on the App Store',
   'c.or': 'or',
   'c.b2': 'Write to us',
-  'c.note': 'TestFlight is Apple’s app for testing apps before they launch. It is free.',
+  'c.note': 'The first 30 days are free and complete, no card needed. Jump rope? Check out <a class="tlink" href="../ropelab/">ROPE LAB</a> too.',
 
   'ft.desc': 'Apps for iPhone, Apple Watch and Mac',
-  'ft.state': 'Lapso · in open testing',
+  'ft.state': 'Lapso · on the App Store',
   'ft.top': 'Back to top',
   'ft.apps': 'All apps',
   'ft.priv': 'Privacy',
