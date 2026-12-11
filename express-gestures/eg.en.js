@@ -10,7 +10,7 @@ window.SSCG_EN = {
   'hero.sig': 'An app by',
   'hero.cta': 'Download for Mac',
   'hero.more': 'How to install',
-  'hero.meta': 'Free · Version 1.0.5 · macOS 14 Sonoma or later · signed and notarized by Apple',
+  'hero.meta': 'Free · Version 1.0.6 · macOS 14 Sonoma or later · signed and notarized by Apple',
   'pad.a0': 'Middle click',
 
   'tp.t': 'Trackpad',
@@ -39,7 +39,7 @@ window.SSCG_EN = {
   'kb.go': 'Shortcuts to folders, files and apps',
   'kb.gop': 'Pick a combination, for example <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>D</kbd> or <kbd>fn</kbd> <kbd>⇧</kbd> <kbd>Esc</kbd>, and it opens that folder in Finder, that file with its app, or that app, from anywhere. You can mark apps where it stays out of the way so it does not override their shortcuts.',
   'kb.esc': '<kbd>Esc</kbd> on an alert',
-  'kb.escp': 'Presses Ignore, Cancel or Not Now on alerts that ignore Esc, like “quit unexpectedly”.',
+  'kb.escp': 'Presses Ignore, Cancel, Not Now or Don’t Update on alerts that ignore Esc, like “quit unexpectedly”, and closes the ones with a single OK button. It never presses the highlighted button.',
   'kb.caps': '<kbd>⇪</kbd> Caps Lock',
   'kb.capsp': 'Without the macOS delay: it turns on right away. Optional, off by default.',
   'kb.lid': 'Closed lid',
