@@ -48,7 +48,7 @@ window.SSCG_EN = {
   'how.c2t': 'One colour, one meaning.',
   'how.c2p': 'Each colour tells you what is happening before you read a thing. Never used as decoration.',
   'how.c3t': 'Clear without looking.',
-  'how.c3p': 'Every moment has its own sound and buzz on your wrist. No tracking: your data stays on your devices.',
+  'how.c3p': 'Every moment has its own sound and buzz on your wrist. No accounts or ads inside the apps, and no use of the iPhone advertising identifier.',
 
   'ft.desc': 'Apps for iPhone, Apple Watch and Mac',
   'ft.support': 'Support',

@@ -1,8 +1,10 @@
 # SSCG
 
-> SSCG hace apps para iPhone, Apple Watch y Mac que se usan en movimiento: entrenando, navegando el Delta del Paraná (Argentina), esquiando o de viaje. Sin cuentas, sin publicidad y sin rastreo. Contacto: sscg.tech@gmail.com
+> SSCG hace apps para iPhone, Apple Watch y Mac que se usan en movimiento: entrenando, navegando el Delta del Paraná (Argentina), esquiando o de viaje. Sin cuentas y sin publicidad dentro de las apps, y ninguna usa el identificador de publicidad del iPhone. Contacto: sscg.tech@gmail.com
 
-SSCG makes iPhone, Apple Watch and Mac apps for life on the move: training, boating the Paraná Delta (Argentina), skiing and travelling. No accounts, no ads, no tracking.
+Medición de anuncios: Marea Delta y Delta Maps le avisan a Meta, de forma limitada, cuándo se abren, cuándo empieza una prueba (Delta Maps) y si alguien se suscribe, para medir los anuncios; se puede apagar en Acerca de. Lapso, ROPE LAB, Mi Suplemento, Colonia Viajes y Express Gestures no tienen herramientas de seguimiento. Detalle en la política de privacidad de cada app.
+
+SSCG makes iPhone, Apple Watch and Mac apps for life on the move: training, boating the Paraná Delta (Argentina), skiing and travelling. No accounts and no ads inside the apps, and none uses the iPhone advertising identifier. Marea Delta and Delta Maps tell Meta, in a limited way, when they are opened, when a trial starts (Delta Maps) and when someone subscribes, to measure ads; this can be turned off in About.
 
 Precios en dólares de EE. UU.; Apple los muestra en la moneda de cada país. / Prices in US dollars; Apple shows the local equivalent.
 
