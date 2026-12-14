@@ -1201,7 +1201,7 @@ function vInicio() {
     </div>
     ${a.cargando ? '<div class="cargando oscuro"></div>' : ''}
     <div class="centro" style="margin-top:18px"><button class="enlace" data-a="demo">✨ Probar con un viaje de ejemplo</button></div>
-    <p class="pie centro" style="margin-top:24px">También está la app para iPhone. <a href="../instalar/">Cómo instalarla</a></p>
+    <p class="pie centro" style="margin-top:24px">También está la app para iPhone. <a href="instalar/">Cómo instalarla</a></p>
     ${a.conectado ? '<p class="centro"><button class="enlace" style="font-size:13px" data-a="salir-apple">Salir de mi Apple ID</button></p>' : ''}`;
 }
 
