@@ -140,14 +140,6 @@
   // ═══════════ Snow Buddy ═══════════
   (() => { const vis = $('.v-snow'); layer(vis, $('.v-snow .layer')); play(vis); })();
 
-  // ═══════════ Colonia: el total de gastos se suma ═══════════
-  (() => {
-    const vis = $('.v-colonia'), tot = $('.cl-total');
-    let v = 136500;
-    const fmt = (n) => '$ ' + n.toLocaleString('es-AR');
-    play(vis, 2500, () => { v = v >= 232500 ? 136500 : v + 48000; set(tot, fmt(v)); });
-  })();
-
   // ═══════════ Tu Suplemento: se tildan las tomas del día ═══════════
   (() => {
     const vis = $('.v-supl'), items = $$('.sp-list li'), ring = $('.sp-ring'), n = $('.sp-n');
