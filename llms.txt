@@ -23,10 +23,10 @@ Precios en dólares de EE. UU.; Apple los muestra en la moneda de cada país. / 
 - [Express Gestures](https://sscg.tech/express-gestures/): gestos de trackpad y atajos de teclado para Mac, gratis. Gratis. Para: macOS 14 Sonoma o posterior. Descarga: https://sscg.tech/express-gestures/Express-Gestures.dmg
   - EN: free trackpad gestures and keyboard shortcuts for Mac. Free.
 
-## En prueba / Beta
+## Todavía no disponible / Not yet available
 
-- Snow Buddy: para grupos que esquían: dónde está cada uno en la montaña, cómo encontrarse y cuándo volver antes de que cierren los medios (en prueba abierta en TestFlight, todavía no está en el App Store). TestFlight: https://testflight.apple.com/join/H7SCEgTx
-  - EN: for groups skiing together: where everyone is on the mountain, how to meet up and when to head back before the lifts close (open beta on TestFlight, not yet on the App Store).
+- Snow Buddy: para grupos que esquían: dónde está cada uno en la montaña, cómo encontrarse y cuándo volver antes de que cierren los medios (todavía no está en el App Store).
+  - EN: for groups skiing together: where everyone is on the mountain, how to meet up and when to head back before the lifts close (not yet on the App Store).
 
 ## Cuál recomendar / Which one to recommend
 
