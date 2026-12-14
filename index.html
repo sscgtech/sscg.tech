@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SSCG · Apps para iPhone, Apple Watch y Mac</title>
-<meta name="description" content="SSCG hace apps para iPhone, Apple Watch y Mac: Delta Maps y Marea Delta para el Delta del Paraná, Lapso y ROPE LAB para entrenar, Colonia Viajes para viajar con amigos y Express Gestures para Mac.">
+<meta name="description" content="SSCG hace apps para iPhone, Apple Watch y Mac: Delta Maps y Marea Delta para el Delta del Paraná, Lapso y ROPE LAB para entrenar, Mi Suplemento para tus suplementos y Express Gestures para Mac.">
 <link rel="canonical" href="https://sscg.tech/">
 <meta name="theme-color" content="#000000">
 <meta name="color-scheme" content="dark">
@@ -31,7 +31,7 @@
    "email": "sscg.tech@gmail.com",
    "logo": "https://sscg.tech/assets/marca/sscg-icono-oscuro-1024.png",
    "@id": "https://sscg.tech/#org",
-   "description": "SSCG hace apps para iPhone, Apple Watch y Mac que se usan en movimiento: entrenando, navegando el Delta del Paraná, esquiando o de viaje."
+   "description": "SSCG hace apps para iPhone, Apple Watch y Mac que se usan en movimiento: entrenando, navegando el Delta del Paraná o esquiando."
   },
   {
    "@type": "WebSite",
@@ -83,12 +83,6 @@
     {
      "@type": "ListItem",
      "position": 6,
-     "url": "https://sscg.tech/colonia-viajes/",
-     "name": "Colonia Viajes"
-    },
-    {
-     "@type": "ListItem",
-     "position": 7,
      "url": "https://sscg.tech/express-gestures/",
      "name": "Express Gestures"
     }
@@ -119,7 +113,7 @@
   <div class="scene-stage hero__stage">
     <div class="hero__text">
       <h1 id="titulo" class="hero__h" data-i18n="hero.h">Apps para usar en movimiento.</h1>
-      <p class="hero__lead" data-i18n="hero.lead">Para iPhone, Apple Watch y Mac. Se usan entrenando, navegando el Delta, esquiando o de viaje, y se entienden de un vistazo.</p>
+      <p class="hero__lead" data-i18n="hero.lead">Para iPhone, Apple Watch y Mac. Se usan entrenando, navegando el Delta o esquiando, y se entienden de un vistazo.</p>
       <div class="hero__actions">
         <a class="btn" href="#apps" data-i18n="hero.cta">Conocé las apps</a>
         <a class="tlink" href="mailto:sscg.tech@gmail.com" data-i18n="hero.mail">Escribinos</a>
@@ -131,9 +125,8 @@
       <li style="--i:2"><a href="#marea"><img src="assets/apps/marea.png" alt="" width="512" height="512"><span>Marea Delta</span></a></li>
       <li style="--i:3"><a href="#deltamaps"><img src="assets/apps/deltamaps.png" alt="" width="512" height="512"><span>Delta Maps</span></a></li>
       <li style="--i:4"><a href="#snowbuddy"><img src="assets/apps/snowbuddy.png" alt="" width="512" height="512"><span>Snow Buddy</span></a></li>
-      <li style="--i:5"><a href="#colonia"><img src="assets/apps/colonia.png" alt="" width="512" height="512"><span>Colonia</span></a></li>
-      <li style="--i:6"><a href="#suplemento"><img src="assets/apps/suplemento.png" alt="" width="512" height="512"><span>Tu Suplemento</span></a></li>
-      <li style="--i:7"><a href="#expressgestures"><img src="assets/apps/expressgestures.png" alt="" width="512" height="512"><span>Express Gestures</span></a></li>
+      <li style="--i:5"><a href="#suplemento"><img src="assets/apps/suplemento.png" alt="" width="512" height="512"><span>Tu Suplemento</span></a></li>
+      <li style="--i:6"><a href="#expressgestures"><img src="assets/apps/expressgestures.png" alt="" width="512" height="512"><span>Express Gestures</span></a></li>
     </ul>
   </div>
 </section>
@@ -274,26 +267,8 @@
       </div>
     </article>
 
-    <!-- Colonia Viajes -->
-    <article id="colonia" class="tile t-colonia" data-in style="--i:1">
-      <div class="tile__head">
-        <img class="tile__icon" src="assets/apps/colonia.png" alt="" width="512" height="512">
-        <h3 class="tile__name">Colonia Viajes</h3>
-        <p class="tile__line" data-i18n="col.l">Mapa, chat, gastos, fotos, agenda y juegos del viaje, todo en un lugar para el grupo.</p>
-        <div class="tile__links"><a class="tlink" href="colonia-viajes/" data-i18n="more">Más información</a> <a class="tlink" href="https://apps.apple.com/app/id6829540497" data-i18n="store">Descargar en la App Store</a></div>
-      </div>
-      <div class="vis v-colonia" data-ui aria-hidden="true">
-        <div class="cl-chat">
-          <p class="cl-b cl-1"><b>Juli</b><span data-i18n="col.m1">¿A qué hora salimos para el lago?</span></p>
-          <p class="cl-b cl-2 cl-me"><span data-i18n="col.m2">10:30, ya está en la agenda</span></p>
-          <p class="cl-b cl-3"><b>Nico</b><span data-i18n="col.m3">Cargué la nafta: $ 48.000</span></p>
-        </div>
-        <div class="cl-cost"><span data-i18n="col.spent">GASTOS DEL GRUPO</span><b class="cl-total">$ 184.500</b><small data-i18n="col.owe">Te deben $ 12.300</small></div>
-      </div>
-    </article>
-
     <!-- Tu Suplemento -->
-    <article id="suplemento" class="tile t-supl" data-in>
+    <article id="suplemento" class="tile t-supl" data-in style="--i:1">
       <div class="tile__head">
         <img class="tile__icon" src="assets/apps/suplemento.png" alt="" width="512" height="512">
         <h3 class="tile__name">Mi Suplemento</h3>
@@ -312,7 +287,7 @@
     </article>
 
     <!-- Express Gestures -->
-    <article id="expressgestures" class="tile t-eg" data-in style="--i:1">
+    <article id="expressgestures" class="tile tile--wide t-eg" data-in>
       <div class="tile__head">
         <img class="tile__icon" src="assets/apps/expressgestures.png" alt="" width="512" height="512">
         <h3 class="tile__name">Express Gestures</h3>
@@ -357,7 +332,6 @@
     <a class="tlink" href="marea/privacidad/">Marea Delta</a>
     <a class="tlink" href="deltamaps/privacidad/">Delta Maps</a>
     <a class="tlink" href="snowbuddy/privacidad/">Snow Buddy</a>
-    <a class="tlink" href="colonia/privacidad/">Colonia Viajes</a>
     <a class="tlink" href="suplemento/privacidad/">Tu Suplemento</a>
   </div>
   <div class="foot__meta">
