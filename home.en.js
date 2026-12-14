@@ -12,7 +12,6 @@ window.SSCG_EN = {
   'apps.t': 'An app for every moment.',
   'more': 'Learn more',
   'store': 'Download on the App Store',
-  'try': 'Try on TestFlight',
   'dl.mac': 'Download for Mac',
 
   'lapso.l': 'Interval timer for Apple Watch. A huge number, one colour for each moment.',
@@ -41,7 +40,7 @@ window.SSCG_EN = {
   "rope.f2": "Your session in a 3D viewer.",
   "rope.f3": "The first 15 days are free.",
   "snow.f1": "Your day: distance, speed and vertical.",
-  "snow.f2": "Open beta: not on the App Store yet.",
+  "snow.f2": "Not on the App Store yet.",
   "supl.f1": "Mark a dose as taken from the notification itself.",
   "supl.f2": "It tells you when the tub is running out.",
   "supl.f3": "It is free.",
