@@ -1,94 +1,102 @@
-/* Express Gestures — página de descarga (sscg.tech/express-gestures). Base y tokens en ../assets/sscg.css. */
+/* Express Gestures. Idea: los dedos sobre el trackpad, como en la portada (fila .fila--eg). Elegís un gesto y lo ves hecho. Base en /assets/app.css. */
+:root{--eg:#23272E;--pad:#3B414B}
 
-main { padding-top: 56px; }
+/* trackpad: dedos dibujados en HTML (es interfaz). Sin script quedan tres dedos quietos en el centro. */
+.pad{position:relative;width:100%}
+.pad__s{position:relative;aspect-ratio:16/10.4;background:var(--pad);border-radius:clamp(18px,2.2vw,30px);overflow:hidden}
+.pad i{position:absolute;width:9%;aspect-ratio:1;border-radius:50%;background:#fff;left:var(--x,50%);top:var(--y,50%);translate:-50% -50%;opacity:0;transition:left .7s cubic-bezier(.45,0,.2,1),top .7s cubic-bezier(.45,0,.2,1),opacity .22s,scale .16s}
+.pad i:nth-child(2){--x:38%;opacity:1}.pad i:nth-child(3){--x:50%;--y:46%;opacity:1}.pad i:nth-child(4){--x:62%;opacity:1}
+.js .pad i{opacity:0}.js .pad i.on{opacity:1}.pad i.tap{scale:.8}
+.pad__z{position:absolute;inset:0 0 0 auto;width:20%;background:#FACC15;opacity:0;transition:opacity .3s}
+.pad.edge .pad__z{opacity:.28}
 
-/* ——— Portada ——— */
-.hero {
-  min-height: calc(100svh - 56px);
-  padding: clamp(40px, 6vw, 96px) var(--m);
-  display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
-  align-items: center; gap: clamp(32px, 5vw, 80px);
-  max-width: 1280px; margin: 0 auto;
+/* primera pantalla */
+.eh{background:var(--eg);color:#fff;min-height:100svh;display:grid;grid-template-columns:minmax(0,50fr) minmax(0,50fr);gap:clamp(28px,4vw,72px);padding:110px var(--m) clamp(48px,7svh,80px);align-items:center}
+.eh__t{display:grid;gap:clamp(24px,4svh,40px)}
+.eh h1{font-size:min(11.6vw,23svh);line-height:.8}
+.eh h1 span{display:block}
+.eh h1 img{width:.56em;height:.56em;border-radius:22.5%;margin-bottom:.12em}
+.eh__b{display:grid;gap:22px}.eh__b .lead{max-width:26ch}
+.eh__m{color:#C9D1D9;max-width:48ch}
+.eh__p{margin:0;display:grid;gap:18px}
+.eh__p{position:relative}
+.eh__g{position:absolute;left:clamp(18px,2vw,28px);right:clamp(18px,2vw,28px);bottom:clamp(14px,1.6vw,24px);color:var(--neg);display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 20px}
+.eh__g b{font-size:var(--h3);font-weight:700;font-stretch:80%;line-height:1.05}
+.eh__g>span{font-weight:600}
+
+/* trackpad: el gesto que elegís */
+.tp{background:#8EC5FF;color:var(--neg);padding:clamp(80px,12svh,140px) 0}
+.tp__g{display:grid;grid-template-columns:minmax(0,46fr) minmax(0,54fr);gap:clamp(28px,4vw,72px);align-items:start}
+.tp__c{display:grid;gap:22px}.tp__l{max-width:24ch}
+.tp__grp{display:grid;gap:6px;margin-top:14px}.tp__grp h3{margin-bottom:8px}
+.g{font:inherit;color:inherit;text-align:left;background:rgb(13 17 23/.08);border:0;padding:16px 20px 17px;display:grid;grid-template-columns:minmax(0,13ch) minmax(0,1fr);gap:4px 20px;cursor:pointer;transition:background-color .15s,color .15s,transform .15s}
+.g:hover{background:rgb(13 17 23/.16)}.g:active{transform:scale(.985)}
+.g[aria-pressed=true]{background:var(--neg);color:#fff}
+.g__q{font-weight:500}.g__r{font-weight:700;font-size:1.15rem;line-height:1.25}.g__d{grid-column:2;line-height:1.4}
+.tp__v{position:sticky;top:40px;display:grid;gap:22px}
+.tp__v .pad__s{background:var(--eg)}
+/* arriba: trackpad plateado, como el del Mac, con dedos oscuros */
+.eh .pad__s{background:#C9CED6}.eh .pad i{background:var(--neg)}.eh .pad__z{background:#fff}.eh .pad.edge .pad__z{opacity:.6}
+.tp__r{min-height:2.4em;display:grid;gap:6px}
+.tp__r b{font-size:clamp(2rem,1.2rem + 2.6vw,3.6rem);font-weight:800;font-stretch:62%;text-transform:uppercase;line-height:.9}
+.tp__r span{font-weight:600}
+
+/* teclas: tapa de tecla plana, en la letra del sitio */
+kbd{display:inline-block;min-width:1.75em;padding:0 .4em;font:600 .86em/1.6 Archivo,system-ui,sans-serif;text-align:center;border-radius:6px;background:var(--neg);color:#fff;vertical-align:.06em}
+
+/* listas de atajos */
+.ls{display:grid}
+.ls>div{display:grid;grid-template-columns:minmax(0,15ch) minmax(0,1fr);gap:6px 28px;padding:18px 20px}
+.ls dt{font-weight:700;font-size:1.15rem;line-height:1.35}.ls dd{margin:0;max-width:56ch}
+
+/* teclado */
+.kb{background:#FACC15;color:var(--neg);padding:clamp(80px,12svh,140px) 0}
+.kb__g{display:grid;grid-template-columns:minmax(0,46fr) minmax(0,54fr);gap:clamp(28px,4vw,72px);align-items:start}
+.kb__a{display:grid;gap:26px;position:sticky;top:40px}.kb__a .lead{max-width:24ch}
+.kb__i{width:100%;border-radius:18px;background:#fff}
+.kb .ls>div:nth-child(odd){background:rgb(13 17 23/.07)}
+
+/* ventanas y finder */
+.vf{background:var(--bg);padding:clamp(80px,12svh,140px) 0}
+.vf__g{display:grid;grid-template-columns:minmax(0,46fr) minmax(0,54fr);gap:clamp(28px,4vw,72px);align-items:start}
+.vf__a{display:grid;gap:26px}.vf__a p{max-width:40ch}
+.vf .ls>div{background:#161B22;margin-bottom:6px}
+.vf kbd{background:#2D333B}
+/* una pantalla con una ventana que se agranda, como hace el botón verde */
+.pant{width:100%;height:auto;border-radius:18px}
+.pant__w{transform-origin:0 0;animation:verde 5s cubic-bezier(.6,0,.2,1) infinite}
+@keyframes verde{0%,28%{transform:none}42%,72%{transform:translate(-76.2px,-81.5px) scale(1.905,1.852)}86%,100%{transform:none}}
+
+/* instalar */
+.in{background:#DCEBE0;color:var(--neg);padding:clamp(80px,12svh,140px) 0}
+.in__p{list-style:none;padding:0;counter-reset:p;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,2.4vw,40px);margin-top:clamp(34px,5svh,60px)}
+.in__p li{counter-increment:p;font-size:1.15rem;line-height:1.4;display:grid;gap:10px;align-content:start}
+.in__p li::before{content:counter(p);font-size:clamp(4.4rem,2rem + 5vw,8rem);font-weight:800;font-stretch:62%;line-height:.8}
+.in__b{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:22px 40px;align-items:end;margin-top:clamp(48px,7svh,90px)}
+.in__b .lead{max-width:34ch}
+
+/* privacidad y requisitos */
+.pr{background:var(--eg);color:#fff;padding:clamp(80px,12svh,140px) 0}
+.pr__g{display:grid;grid-template-columns:minmax(0,58fr) minmax(0,42fr);gap:clamp(28px,4vw,72px);align-items:end}
+.pr__g>div{display:grid;gap:22px}.pr__g p{max-width:46ch}
+.pr__r{background:var(--bg);padding:clamp(24px,3vw,40px)}
+.pr__r ul{list-style:none;padding:0;display:grid;gap:10px;font-size:1.15rem;font-weight:600}
+
+/* descarga final */
+.fin a{display:grid;align-content:end;gap:14px;background:var(--ink);color:var(--neg);text-decoration:none;padding:clamp(100px,16svh,180px) var(--m) var(--m);transition:background-color .15s,color .15s}
+.fin a:hover{background:var(--am)}.fin h2{font-size:min(13vw,10rem);transition:transform .5s cubic-bezier(.2,.8,.2,1)}.fin a:hover h2{transform:translateX(12px)}
+
+@media(max-width:860px){
+.eh{grid-template-columns:minmax(0,1fr);padding-top:88px;min-height:0}
+.eh h1{font-size:19vw}.eh h1 img{display:none}
+.tp__g,.kb__g,.vf__g,.pr__g{grid-template-columns:minmax(0,1fr)}
+.tp__c{display:contents}
+.tp__v{position:static;margin-bottom:8px}
+.tp__v .pad{width:min(100%,340px)}.tp__r{min-height:0}.tp__r b{font-size:1.9rem}
+.tp__g{gap:18px}.tp__c h2,.tp__l{order:-2}.tp__v{order:-1}
+.kb__a{position:static}
+.ls>div,.g{grid-template-columns:minmax(0,1fr)}.g__d{grid-column:1}
+.in__p{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.in__b{grid-template-columns:minmax(0,1fr)}
 }
-.hero__app img { width: 72px; height: 72px; border-radius: 22.5%; }
-.hero__name { margin-top: 20px; font-size: var(--t-display); line-height: 1.02; }
-.hero__lead { margin-top: 20px; font-size: var(--t-lead); color: var(--muted); max-width: 46ch; }
-.hero__sig { margin-top: 16px; font-size: var(--t-small); color: var(--muted); }
-.hero__actions { margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; }
-.hero__meta { margin-top: 16px; font-size: 13px; color: var(--faint); }
-
-/* Trackpad que va mostrando un gesto distinto cada tanto (eg.js). Sin script queda quieto en el primero. */
-.pad { margin: 0; display: grid; gap: 18px; }
-.pad__surface {
-  position: relative; aspect-ratio: 16 / 10.4;
-  background: var(--surface); border: 1px solid var(--line); border-radius: 22px;
-  overflow: hidden;
-}
-.pad__f {
-  position: absolute; width: 8.5%; aspect-ratio: 1; border-radius: 50%;
-  background: var(--ink); opacity: 0;
-  left: var(--x, 50%); top: var(--y, 50%); translate: -50% -50%;
-  transition: left 700ms var(--ease-in-out), top 700ms var(--ease-in-out), opacity 220ms ease, scale 160ms ease;
-}
-.pad__f.is-on { opacity: .92; }
-.pad__f.is-tap { scale: .82; }
-.pad__zone {
-  position: absolute; top: 0; bottom: 0; right: 0; width: 20%;
-  background: var(--amarillo-suave, #2a2205); border-left: 1px dashed #5c4a0b;
-  opacity: 0; transition: opacity 300ms ease;
-}
-.pad.is-edge .pad__zone { opacity: 1; }
-.pad__lbl { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
-.pad__g { font-family: var(--mono); font-size: 12px; font-weight: 700; letter-spacing: .04em; color: var(--link); }
-.pad__a { font-family: var(--mono); font-size: clamp(18px, 1.8vw, 24px); }
-
-@media (max-width: 860px) {
-  .hero { grid-template-columns: 1fr; min-height: 0; }
-}
-
-/* ——— Bloques ——— */
-.block { max-width: 1280px; margin: 0 auto; padding: clamp(64px, 8vw, 120px) var(--m) 0; }
-.block--narrow p { color: var(--muted); font-size: var(--t-lead); max-width: 62ch; }
-.block--narrow p + p { margin-top: 16px; }
-.block__t { font-size: clamp(28px, 3vw, 40px); line-height: 1.15; margin-bottom: 32px; }
-.block__note { margin-top: 24px; color: var(--muted); font-size: 15px; max-width: 70ch; }
-
-.cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-@media (max-width: 860px) { .cards { grid-template-columns: 1fr; } }
-.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-m); padding: clamp(24px, 3vw, 40px); }
-.card__k { font-family: var(--mono); font-size: 12px; font-weight: 700; letter-spacing: .04em; color: var(--link); margin-bottom: 20px; }
-.list { margin: 0; display: grid; gap: 18px; }
-.list > div { display: grid; grid-template-columns: minmax(120px, 34%) 1fr; gap: 16px; padding-top: 18px; border-top: 1px solid var(--line); }
-.list > div:first-child { padding-top: 0; border-top: 0; }
-.list dt { font-weight: 600; }
-.list dd { margin: 0; color: var(--muted); }
-@media (max-width: 520px) { .list > div { grid-template-columns: 1fr; gap: 4px; } }
-
-kbd {
-  display: inline-block; min-width: 1.7em; padding: 0 .4em;
-  font-family: var(--mono); font-size: .82em; line-height: 1.6; text-align: center;
-  border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 5px; background: var(--bg); color: var(--ink);
-}
-
-.steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
-@media (max-width: 960px) { .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 520px) { .steps { grid-template-columns: 1fr; } }
-.steps li { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-m); padding: 24px; display: grid; gap: 12px; align-content: start; }
-.steps b { font-family: var(--mono); font-size: 28px; color: var(--brand); line-height: 1; }
-.cta { margin-top: 40px; }
-
-/* ——— Pie (amarillo, como el resto del sitio) ——— */
-.foot { margin-top: var(--gap); background: var(--brand); color: var(--on-brand); padding: 40px var(--m) 24px; display: flex; flex-direction: column; min-height: 60svh; }
-.foot__top { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 40px; font-size: 15px; }
-.foot__top .tlink { margin-left: auto; }
-.foot .tlink { color: var(--on-brand); }
-.foot__brand { display: flex; align-items: center; gap: 16px; margin: 0; }
-.foot__brand img { width: 150px; height: auto; }
-.foot__mail { margin-top: auto; padding-top: 80px; display: block; text-decoration: none; font-family: var(--mono); font-weight: 700; letter-spacing: -0.04em; line-height: 1; font-size: clamp(30px, 6.6vw, 124px); white-space: nowrap; transition: transform 400ms var(--ease-out); }
-.foot__mail:hover { transform: translateX(10px); }
-.foot__meta { margin-top: 18px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; font-size: 14px; }
-@media (max-width: 700px) {
-  .foot__top .tlink { margin-left: 0; }
-  .foot__mail { font-size: 11.5vw; }
-  .foot__mail span { display: block; }
-}
+@media(max-width:520px){.in__p{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.pant__w{animation:none}}
