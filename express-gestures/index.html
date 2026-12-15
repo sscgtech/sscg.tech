@@ -2,19 +2,20 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Express Gestures · Gestos y atajos para Mac</title>
 <meta name="description" content="Express Gestures agrega gestos de tres y cuatro dedos al trackpad y atajos de teclado a tu Mac: click del medio, volumen, música, brillo, apps en las teclas F y más.">
 <link rel="canonical" href="https://sscg.tech/express-gestures/">
-<meta name="theme-color" content="#0d1117">
-<link rel="icon" href="icono-256.png">
-<link rel="apple-touch-icon" href="icono-256.png">
+<meta name="theme-color" content="#23272E">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SSCG">
+<meta property="og:url" content="https://sscg.tech/express-gestures/">
 <meta property="og:title" content="Express Gestures · Gestos y atajos para Mac">
 <meta property="og:description" content="Click del medio con tres dedos, volumen y música con cuatro, una app en cada tecla F.">
 <meta property="og:image" content="https://sscg.tech/express-gestures/icono.png">
-<script>document.documentElement.classList.add('js')</script>
-<link rel="stylesheet" href="../assets/sscg.css">
-<link rel="stylesheet" href="eg.css">
+<link rel="icon" href="/express-gestures/icono-256.png">
+<link rel="apple-touch-icon" href="/express-gestures/icono-256.png">
 <!-- seo:inicio -->
 <script type="application/ld+json">
 {
@@ -81,135 +82,141 @@
 }
 </script>
 <!-- seo:fin -->
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preload" href="/assets/fuentes/Archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/app.css?v=2026-12-14">
+<link rel="stylesheet" href="/express-gestures/eg.css?v=2026-12-14">
 </head>
 <body>
-
-<header class="bar">
-  <a class="bar__mark" href="../"><img src="../assets/marca/sscg-logo-oscuro.svg" alt="SSCG" width="120" height="25"></a>
-  <nav class="bar__links" aria-label="Express Gestures">
-    <a class="link" href="#trackpad" data-i18n="nav.trackpad">Trackpad</a>
-    <a class="link" href="#teclado" data-i18n="nav.teclado">Teclado</a>
-    <a class="link" href="#instalar" data-i18n="nav.instalar">Cómo se instala</a>
-    <a class="link" href="#privacidad" data-i18n="nav.priv">Privacidad</a>
-  </nav>
-  <button class="lang" type="button"><b>ES</b> · EN</button>
-  <a class="btn btn--small" href="Express-Gestures.dmg" download data-i18n="nav.cta">Descargar</a>
+<header class="nav">
+  <a class="nav__m" href="/" aria-label="SSCG"><img src="/assets/marca/sscg-logo-oscuro.svg" alt="SSCG" width="125" height="26"></a>
+  <nav aria-label="SSCG"><a href="/#expressgestures"><span data-l="es">Apps</span><span data-l="en">Apps</span></a><a href="/soporte/"><span data-l="es">Soporte</span><span data-l="en">Support</span></a></nav>
+  <button class="nav__l" type="button" lang="en" aria-label="Switch to English">English</button>
 </header>
-
 <main>
 
-<section class="hero" aria-labelledby="titulo">
-  <div class="hero__text">
-    <div class="hero__app"><img src="icono-256.png" alt="" width="72" height="72"></div>
-    <h1 id="titulo" class="hero__name">Express Gestures</h1>
-    <p class="hero__lead" data-i18n="hero.lead">Más gestos para el trackpad y atajos para el teclado. Vive en la barra de menús y cada función se prende o se apaga en un click.</p>
-    <p class="hero__sig"><span data-i18n="hero.sig">Una app de</span> <span class="sig"><img src="../assets/marca/sscg-isotipo-oscuro.svg" alt="" width="16" height="16">SSCG</span></p>
-    <div class="hero__actions">
-      <a class="btn" href="Express-Gestures.dmg" download data-i18n="hero.cta">Descargar para Mac</a>
-      <a class="tlink" href="#instalar" data-i18n="hero.more">Cómo se instala</a>
-    </div>
-    <p class="hero__meta" data-i18n="hero.meta">Gratis · Versión 1.0.6 · macOS 14 Sonoma o posterior · firmada y verificada por Apple</p>
+<section class="eh" aria-labelledby="t">
+ <div class="eh__t">
+  <h1 id="t"><img src="/express-gestures/icono-256.png" alt="" width="128" height="128"><span>Express</span> <span>Gestures</span></h1>
+  <div class="eh__b">
+    <p class="lead"><span data-l="es">Más gestos para el trackpad y atajos para el teclado de tu Mac. Gratis.</span><span data-l="en">More gestures for your Mac's trackpad and shortcuts for its keyboard. Free.</span></p>
+    <p class="acc"><a class="btn" href="/express-gestures/Express-Gestures.dmg" download><span data-l="es">Descargar para Mac</span><span data-l="en">Download for Mac</span></a><a class="mas" href="#instalar"><span data-l="es">Cómo se instala</span><span data-l="en">How to install</span></a></p>
+    <p class="eh__m"><span data-l="es">Versión 1.0.6 · macOS 14 Sonoma o posterior · firmada y verificada por Apple. Vive en la barra de menús y cada función se prende o se apaga en un click.</span><span data-l="en">Version 1.0.6 · macOS 14 Sonoma or later · signed and notarized by Apple. It lives in the menu bar, and every feature turns on or off with one click.</span></p>
   </div>
-
-  <figure class="pad" aria-hidden="true">
-    <div class="pad__surface">
-      <i class="pad__f f1"></i><i class="pad__f f2"></i><i class="pad__f f3"></i><i class="pad__f f4"></i>
-      <span class="pad__zone"></span>
-    </div>
-    <figcaption class="pad__lbl"><span class="pad__g">3 DEDOS · TOQUE</span><b class="pad__a" data-i18n="pad.a0">Click del medio</b></figcaption>
+ </div>
+  <figure class="eh__p">
+    <div class="pad" data-ui aria-hidden="true"><div class="pad__s"><span class="pad__z"></span><i></i><i></i><i></i><i></i></div></div>
+    <figcaption class="eh__g"><b><span data-l="es">Click del medio</span><span data-l="en">Middle click</span></b><span><span data-l="es">Tres dedos, toque</span><span data-l="en">Three fingers, tap</span></span></figcaption>
   </figure>
 </section>
 
-<section id="trackpad" class="block" aria-labelledby="trackpad-t">
-  <h2 id="trackpad-t" class="block__t" data-in data-i18n="tp.t">Trackpad</h2>
-  <div class="cards">
-    <article class="card" data-in>
-      <p class="card__k" data-i18n="tp.k3">Tres dedos</p>
-      <dl class="list">
-        <div><dt data-i18n="tp.tap">Toque</dt><dd data-i18n="tp.3tap">Click del botón del medio: abre links en otra pestaña y cierra pestañas.</dd></div>
-        <div><dt data-i18n="tp.updown">Arriba o abajo</dt><dd data-i18n="tp.3ud">Mission Control y App Exposé.</dd></div>
-        <div><dt data-i18n="tp.edge">En el borde derecho</dt><dd data-i18n="tp.3edge">Arriba o abajo cambia el brillo. El ancho de esa zona se elige en los ajustes.</dd></div>
-      </dl>
-    </article>
-    <article class="card" data-in style="--i:1">
-      <p class="card__k" data-i18n="tp.k4">Cuatro dedos</p>
-      <dl class="list">
-        <div><dt data-i18n="tp.tap">Toque</dt><dd data-i18n="tp.4tap">Pausa o reproduce la música.</dd></div>
-        <div><dt data-i18n="tp.updown">Arriba o abajo</dt><dd data-i18n="tp.4ud">Volumen, con el mismo cartel que las teclas del Mac.</dd></div>
-        <div><dt data-i18n="tp.side">A los costados</dt><dd data-i18n="tp.4side">Canción siguiente o anterior. La dirección se elige en los ajustes.</dd></div>
-      </dl>
-    </article>
+<section class="tp" id="trackpad" aria-labelledby="tp-h">
+  <div class="marco tp__g">
+    <div class="tp__c">
+      <h2 id="tp-h" data-e><span data-l="es">Trackpad</span><span data-l="en">Trackpad</span></h2>
+      <p class="lead tp__l"><span data-l="es">Elegí un gesto y miralo en el trackpad.</span><span data-l="en">Pick a gesture and watch it on the trackpad.</span></p>
+      <div class="tp__grp">
+        <h3><span data-l="es">Tres dedos</span><span data-l="en">Three fingers</span></h3>
+        <button class="g" type="button" data-g="g3tap" aria-pressed="false"><span class="g__q"><span data-l="es">Toque</span><span data-l="en">Tap</span></span><span class="g__r"><span data-l="es">Click del medio</span><span data-l="en">Middle click</span></span><span class="g__d"><span data-l="es">El botón del medio: abre links en otra pestaña y cierra pestañas.</span><span data-l="en">The middle button: open links in a new tab and close tabs.</span></span></button>
+        <button class="g" type="button" data-g="g3ud" aria-pressed="false"><span class="g__q"><span data-l="es">Arriba o abajo</span><span data-l="en">Up or down</span></span><span class="g__r"><span data-l="es">Mission Control y App Exposé</span><span data-l="en">Mission Control and App Exposé</span></span></button>
+        <button class="g" type="button" data-g="g3edge" aria-pressed="false"><span class="g__q"><span data-l="es">En el borde derecho</span><span data-l="en">On the right edge</span></span><span class="g__r"><span data-l="es">Brillo</span><span data-l="en">Brightness</span></span><span class="g__d"><span data-l="es">Arriba o abajo cambia el brillo. El ancho de esa zona se elige en los ajustes.</span><span data-l="en">Up or down changes the brightness. You choose how wide that zone is in the settings.</span></span></button>
+      </div>
+      <div class="tp__grp">
+        <h3><span data-l="es">Cuatro dedos</span><span data-l="en">Four fingers</span></h3>
+        <button class="g" type="button" data-g="g4tap" aria-pressed="false"><span class="g__q"><span data-l="es">Toque</span><span data-l="en">Tap</span></span><span class="g__r"><span data-l="es">Pausa o reproduce la música</span><span data-l="en">Plays or pauses the music</span></span></button>
+        <button class="g" type="button" data-g="g4ud" aria-pressed="false"><span class="g__q"><span data-l="es">Arriba o abajo</span><span data-l="en">Up or down</span></span><span class="g__r"><span data-l="es">Volumen</span><span data-l="en">Volume</span></span><span class="g__d"><span data-l="es">Con el mismo cartel que las teclas del Mac.</span><span data-l="en">With the same on-screen indicator as the Mac keys.</span></span></button>
+        <button class="g" type="button" data-g="g4side" aria-pressed="false"><span class="g__q"><span data-l="es">A los costados</span><span data-l="en">Sideways</span></span><span class="g__r"><span data-l="es">Canción siguiente o anterior</span><span data-l="en">Next or previous track</span></span><span class="g__d"><span data-l="es">La dirección se elige en los ajustes.</span><span data-l="en">You choose the direction in the settings.</span></span></button>
+      </div>
+    </div>
+    <div class="tp__v">
+      <div class="pad pad--g" data-ui aria-hidden="true"><div class="pad__s"><span class="pad__z"></span><i></i><i></i><i></i><i></i></div></div>
+      <p class="tp__r" aria-live="polite"><b></b><span></span></p>
+    </div>
   </div>
 </section>
 
-<section id="teclado" class="block" aria-labelledby="teclado-t">
-  <h2 id="teclado-t" class="block__t" data-in data-i18n="kb.t">Teclado, ventanas y Finder</h2>
-  <div class="cards">
-    <article class="card" data-in>
-      <p class="card__k" data-i18n="kb.k">Teclado</p>
-      <dl class="list">
-        <div><dt><kbd>F1</kbd>–<kbd>F12</kbd></dt><dd data-i18n="kb.f">Cada tecla abre la app que elijas. Con <kbd>fn</kbd> siguen siendo las F de siempre.</dd></div>
-        <div><dt data-i18n="kb.cmd">Toque de <kbd>⌘</kbd></dt><dd data-i18n="kb.cmdp">Muestra el Dock escondido.</dd></div>
-        <div><dt><kbd>⌘</kbd> <kbd>2</kbd></dt><dd data-i18n="kb.at">Escribe @. Opcional, viene apagado.</dd></div>
-        <div><dt data-i18n="kb.f5"><kbd>F5</kbd> en el navegador</dt><dd data-i18n="kb.f5p">Recarga la página.</dd></div>
-        <div><dt><kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>D</kbd></dt><dd data-i18n="kb.dl">Copia el último archivo descargado (el archivo, no la ruta) para pegarlo con <kbd>⌘</kbd> <kbd>V</kbd> en un chat, un mail o una carpeta. La carpeta se elige en los ajustes. Si usás Rectangle o Magnet, es su atajo de “primer tercio”: apagalo en Ajustes › Teclado › Otros.</dd></div>
-        <div><dt data-i18n="kb.go">Atajos a carpetas, archivos y apps</dt><dd data-i18n="kb.gop">Elegís una combinación, por ejemplo <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>D</kbd> o <kbd>fn</kbd> <kbd>⇧</kbd> <kbd>Esc</kbd>, y abre esa carpeta en el Finder, ese archivo con su app o esa app, desde cualquier app. Podés marcar apps donde no actúa para no pisar sus atajos.</dd></div>
-        <div><dt data-i18n="kb.esc"><kbd>Esc</kbd> en un cartel</dt><dd data-i18n="kb.escp">Aprieta Ignorar, Cancelar, Ahora no o No actualizar en los avisos que no le hacen caso a Esc, como el de “se cerró inesperadamente”, y cierra los que tienen un solo botón OK. Nunca aprieta el botón resaltado.</dd></div>
-        <div><dt data-i18n="kb.caps"><kbd>⇪</kbd> Bloq Mayús</dt><dd data-i18n="kb.capsp">Sin la demora de macOS: prende al toque. Opcional, viene apagado.</dd></div>
-        <div><dt data-i18n="kb.lid">Tapa cerrada</dt><dd data-i18n="kb.lidp">La Mac sigue despierta con la tapa cerrada y se duerme por tiempo o con poca batería. Opcional, viene apagado.</dd></div>
-      </dl>
-    </article>
-    <article class="card" data-in style="--i:1">
-      <p class="card__k" data-i18n="win.k">Ventanas y Finder</p>
-      <dl class="list">
-        <div><dt data-i18n="win.green">Botón verde</dt><dd data-i18n="win.greenp">La ventana ocupa toda la pantalla en el escritorio donde estás. Otro click la devuelve a su tamaño.</dd></div>
-        <div><dt><kbd>⌥</kbd> + <span data-i18n="win.green2">botón verde</span></dt><dd data-i18n="win.full">Pantalla completa en un escritorio nuevo.</dd></div>
-        <div><dt data-i18n="win.enter"><kbd>Enter</kbd> en el Finder</dt><dd data-i18n="win.enterp">Abre la carpeta o el archivo. Con <kbd>⌥</kbd> cambia el nombre.</dd></div>
-        <div><dt data-i18n="win.del"><kbd>⌫</kbd> en el Finder</dt><dd data-i18n="win.delp">Vuelve a la carpeta anterior.</dd></div>
-        <div><dt><kbd>⌃</kbd> <kbd>⌥</kbd> + <kbd>←</kbd> <kbd>→</kbd></dt><dd data-i18n="win.split">Pantalla dividida: la ventana ocupa esa mitad y elegís cuál va en la otra.</dd></div>
-        <div><dt><kbd>⌃</kbd> <kbd>⌥</kbd> + <kbd>↑</kbd> <kbd>↓</kbd></dt><dd data-i18n="win.updown">Llena la pantalla o minimiza. Las teclas se eligen en los ajustes.</dd></div>
-      </dl>
-    </article>
-  </div>
-  <p class="block__note" data-in data-i18n="kb.note">Todo se prende o se apaga por separado en los ajustes, desde el ícono de la barra de menús.</p>
-</section>
-
-<section id="instalar" class="block" aria-labelledby="instalar-t">
-  <h2 id="instalar-t" class="block__t" data-in data-i18n="in.t">Cómo se instala</h2>
-  <ol class="steps">
-    <li data-in><b>1</b><p data-i18n="in.s1">Abrí el archivo descargado y arrastrá Express Gestures a Aplicaciones.</p></li>
-    <li data-in style="--i:1"><b>2</b><p data-i18n="in.s2">Abrila. Aparece el ícono de una mano en la barra de menús.</p></li>
-    <li data-in style="--i:2"><b>3</b><p data-i18n="in.s3">Dale el permiso de Accesibilidad cuando te lo pida: sin él no puede simular clicks ni teclas.</p></li>
-    <li data-in style="--i:3"><b>4</b><p data-i18n="in.s4">En Ajustes del Sistema › Trackpad › Más gestos, apagá Mission Control y App Exposé para que no choquen con los de la app.</p></li>
-  </ol>
-  <p class="block__note" data-in data-i18n="in.upd">Las actualizaciones llegan solas: una vez por día revisa si hay una versión nueva y te pregunta antes de instalarla.</p>
-  <div class="cta" data-in>
-    <a class="btn" href="Express-Gestures.dmg" download data-i18n="hero.cta">Descargar para Mac</a>
+<section class="kb" id="teclado" aria-labelledby="kb-h">
+  <div class="marco kb__g">
+    <div class="kb__a" data-e>
+      <h2 id="kb-h"><span data-l="es">Teclado</span><span data-l="en">Keyboard</span></h2>
+      <p class="lead"><span data-l="es">Una app en cada tecla F. Con <kbd>fn</kbd> siguen siendo las F de siempre.</span><span data-l="en">One app on every F key. With <kbd>fn</kbd> they are the usual F keys.</span></p>
+      <img class="kb__i" src="/assets/eg/teclas-f.jpg" width="1040" height="836" loading="lazy" alt="Los ajustes de Express Gestures, pestaña Teclado: F11 abre Safari, F12 abre Claude, y F5 recarga la página en el navegador" data-en-alt="Express Gestures settings, Keyboard tab: F11 opens Safari, F12 opens Claude, and F5 reloads the page in the browser">
+    </div>
+    <dl class="ls" data-e>
+      <div><dt><kbd>F1</kbd>–<kbd>F12</kbd></dt><dd><span data-l="es">Cada tecla abre la app que elijas.</span><span data-l="en">Each key opens the app you choose.</span></dd></div>
+      <div><dt><span data-l="es"><kbd>F5</kbd> en el navegador</span><span data-l="en"><kbd>F5</kbd> in the browser</span></dt><dd><span data-l="es">Recarga la página.</span><span data-l="en">Reloads the page.</span></dd></div>
+      <div><dt><span data-l="es">Toque de <kbd>⌘</kbd></span><span data-l="en">Tap <kbd>⌘</kbd></span></dt><dd><span data-l="es">Muestra el Dock escondido.</span><span data-l="en">Shows the hidden Dock.</span></dd></div>
+      <div><dt><kbd>⌘</kbd> <kbd>2</kbd></dt><dd><span data-l="es">Escribe @. Opcional, viene apagado.</span><span data-l="en">Types @. Optional, off by default.</span></dd></div>
+      <div><dt><kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>D</kbd></dt><dd><span data-l="es">Copia el último archivo descargado (el archivo, no la ruta) para pegarlo con <kbd>⌘</kbd> <kbd>V</kbd> en un chat, un mail o una carpeta. La carpeta se elige en los ajustes. Si usás Rectangle o Magnet, es su atajo de “primer tercio”: apagalo en Ajustes › Teclado › Otros.</span><span data-l="en">Copies your last downloaded file (the file, not the path) to paste with <kbd>⌘</kbd> <kbd>V</kbd> in a chat, an email or a folder. You choose the folder in the settings. If you use Rectangle or Magnet, it is their “first third” shortcut: turn it off in Settings › Keyboard › Other.</span></dd></div>
+      <div><dt><span data-l="es">Atajos a carpetas, archivos y apps</span><span data-l="en">Shortcuts to folders, files and apps</span></dt><dd><span data-l="es">Elegís una combinación, por ejemplo <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>D</kbd> o <kbd>fn</kbd> <kbd>⇧</kbd> <kbd>Esc</kbd>, y abre esa carpeta en el Finder, ese archivo con su app o esa app, desde cualquier app. Podés marcar apps donde no actúa para no pisar sus atajos.</span><span data-l="en">Pick a combination, for example <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>D</kbd> or <kbd>fn</kbd> <kbd>⇧</kbd> <kbd>Esc</kbd>, and it opens that folder in Finder, that file with its app, or that app, from anywhere. You can mark apps where it stays out of the way so it does not override their shortcuts.</span></dd></div>
+      <div><dt><span data-l="es"><kbd>Esc</kbd> en un cartel</span><span data-l="en"><kbd>Esc</kbd> on an alert</span></dt><dd><span data-l="es">Aprieta Ignorar, Cancelar, Ahora no o No actualizar en los avisos que no le hacen caso a Esc, como el de “se cerró inesperadamente”, y cierra los que tienen un solo botón OK. Nunca aprieta el botón resaltado.</span><span data-l="en">Presses Ignore, Cancel, Not Now or Don’t Update on alerts that ignore Esc, like “quit unexpectedly”, and closes the ones with a single OK button. It never presses the highlighted button.</span></dd></div>
+      <div><dt><span data-l="es"><kbd>⇪</kbd> Bloq Mayús</span><span data-l="en"><kbd>⇪</kbd> Caps Lock</span></dt><dd><span data-l="es">Sin la demora de macOS: prende al toque. Opcional, viene apagado.</span><span data-l="en">Without the macOS delay: it turns on right away. Optional, off by default.</span></dd></div>
+      <div><dt><span data-l="es">Tapa cerrada</span><span data-l="en">Closed lid</span></dt><dd><span data-l="es">La Mac sigue despierta con la tapa cerrada y se duerme por tiempo o con poca batería. Opcional, viene apagado.</span><span data-l="en">The Mac stays awake with the lid closed and sleeps after a set time or on low battery. Optional, off by default.</span></dd></div>
+    </dl>
   </div>
 </section>
 
-<section id="privacidad" class="block block--narrow" aria-labelledby="privacidad-t">
-  <h2 id="privacidad-t" class="block__t" data-in data-i18n="pr.t">Privacidad</h2>
-  <p data-in data-i18n="pr.p1">Express Gestures no junta ni envía ningún dato. Lee el trackpad y el teclado solo para reconocer los gestos, en tu Mac, sin guardar nada.</p>
-  <p data-in data-i18n="pr.p2">La única conexión que hace es revisar una vez por día la lista de versiones en esta página. Se puede apagar en Ajustes › General.</p>
+<section class="vf" aria-labelledby="vf-h">
+  <div class="marco vf__g">
+    <div class="vf__a" data-e>
+      <h2 id="vf-h"><span data-l="es">Ventanas y Finder</span><span data-l="en">Windows and Finder</span></h2>
+      <svg class="pant" data-ui viewBox="0 0 320 200" aria-hidden="true"><rect width="320" height="200" fill="#8EC5FF"/><g class="pant__w"><rect x="40" y="44" width="168" height="108" rx="7" fill="#F0F6FC"/><rect x="40" y="44" width="168" height="16" rx="7" fill="#DDE3EA"/><circle cx="50" cy="52" r="3.4" fill="#FF5F57"/><circle cx="61" cy="52" r="3.4" fill="#FEBC2E"/><circle class="pant__v" cx="72" cy="52" r="3.4" fill="#28C840"/></g></svg>
+      <p><span data-l="es">Todo se prende o se apaga por separado en los ajustes, desde el ícono de la barra de menús.</span><span data-l="en">Everything turns on or off separately in the settings, from the icon in the menu bar.</span></p>
+    </div>
+    <dl class="ls" data-e>
+      <div><dt><span data-l="es">Botón verde</span><span data-l="en">Green button</span></dt><dd><span data-l="es">La ventana ocupa toda la pantalla en el escritorio donde estás. Otro click la devuelve a su tamaño.</span><span data-l="en">The window fills the screen on the desktop you are on. Another click puts it back to its size.</span></dd></div>
+      <div><dt><kbd>⌥</kbd> + <span data-l="es">botón verde</span><span data-l="en">green button</span></dt><dd><span data-l="es">Pantalla completa en un escritorio nuevo.</span><span data-l="en">Full screen in a new desktop.</span></dd></div>
+      <div><dt><span data-l="es"><kbd>Enter</kbd> en el Finder</span><span data-l="en"><kbd>Return</kbd> in Finder</span></dt><dd><span data-l="es">Abre la carpeta o el archivo. Con <kbd>⌥</kbd> cambia el nombre.</span><span data-l="en">Opens the folder or file. With <kbd>⌥</kbd> it renames it.</span></dd></div>
+      <div><dt><span data-l="es"><kbd>⌫</kbd> en el Finder</span><span data-l="en"><kbd>⌫</kbd> in Finder</span></dt><dd><span data-l="es">Vuelve a la carpeta anterior.</span><span data-l="en">Goes back to the previous folder.</span></dd></div>
+      <div><dt><kbd>⌃</kbd> <kbd>⌥</kbd> + <kbd>←</kbd> <kbd>→</kbd></dt><dd><span data-l="es">Pantalla dividida: la ventana ocupa esa mitad y elegís cuál va en la otra.</span><span data-l="en">Split screen: the window takes that half and you pick the one for the other half.</span></dd></div>
+      <div><dt><kbd>⌃</kbd> <kbd>⌥</kbd> + <kbd>↑</kbd> <kbd>↓</kbd></dt><dd><span data-l="es">Llena la pantalla o minimiza. Las teclas se eligen en los ajustes.</span><span data-l="en">Fills the screen or minimizes. You choose the keys in the settings.</span></dd></div>
+    </dl>
+  </div>
 </section>
 
+<section class="in" id="instalar" aria-labelledby="in-h">
+  <div class="marco">
+    <h2 id="in-h" data-e><span data-l="es">Cómo se instala</span><span data-l="en">How to install</span></h2>
+    <ol class="in__p" data-e>
+      <li><span data-l="es">Abrí el archivo descargado y arrastrá Express Gestures a Aplicaciones.</span><span data-l="en">Open the downloaded file and drag Express Gestures to Applications.</span></li>
+      <li><span data-l="es">Abrila. Aparece el ícono de una mano en la barra de menús.</span><span data-l="en">Open it. A hand icon shows up in the menu bar.</span></li>
+      <li><span data-l="es">Dale el permiso de Accesibilidad cuando te lo pida: sin él no puede simular clicks ni teclas.</span><span data-l="en">Give it the Accessibility permission when it asks: without it, it cannot send clicks or keys.</span></li>
+      <li><span data-l="es">En Ajustes del Sistema › Trackpad › Más gestos, apagá Mission Control y App Exposé para que no choquen con los de la app.</span><span data-l="en">In System Settings › Trackpad › More Gestures, turn off Mission Control and App Exposé so they do not clash with the app.</span></li>
+    </ol>
+    <div class="in__b" data-e>
+      <p class="lead"><span data-l="es">Las actualizaciones llegan solas: una vez por día revisa si hay una versión nueva y te pregunta antes de instalarla.</span><span data-l="en">Updates arrive on their own: once a day it checks for a new version and asks you before installing it.</span></p>
+      <p class="acc"><a class="btn btn--n" href="/express-gestures/Express-Gestures.dmg" download><span data-l="es">Descargar para Mac</span><span data-l="en">Download for Mac</span></a></p>
+    </div>
+  </div>
+</section>
+
+<section class="pr" id="privacidad" aria-labelledby="pr-h">
+  <div class="marco pr__g">
+    <div data-e>
+      <h2 id="pr-h"><span data-l="es">Privacidad</span><span data-l="en">Privacy</span></h2>
+      <p class="lead"><span data-l="es">Express Gestures no junta ni envía ningún dato.</span><span data-l="en">Express Gestures collects and sends no data.</span></p>
+      <p><span data-l="es">Lee el trackpad y el teclado solo para reconocer los gestos, en tu Mac, sin guardar nada. La única conexión que hace es revisar una vez por día la lista de versiones en esta página. Se puede apagar en Ajustes › General.</span><span data-l="en">It reads the trackpad and keyboard only to recognise gestures, on your Mac, and stores nothing. The only connection it makes is checking the version list on this page once a day. You can turn that off in Settings › General.</span></p>
+    </div>
+    <div class="pr__r" data-e>
+      <h3><span data-l="es">Requisitos</span><span data-l="en">Requirements</span></h3>
+      <ul>
+        <li><span data-l="es">macOS 14 Sonoma o posterior</span><span data-l="en">macOS 14 Sonoma or later</span></li>
+        <li><span data-l="es">Versión 1.0.6</span><span data-l="en">Version 1.0.6</span></li>
+        <li><span data-l="es">Gratis</span><span data-l="en">Free</span></li>
+        <li><span data-l="es">Firmada y verificada por Apple</span><span data-l="en">Signed and notarized by Apple</span></li>
+        <li><span data-l="es">Se baja desde esta página, no está en la App Store</span><span data-l="en">Downloaded from this page, not from the App Store</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="fin" aria-labelledby="fin-h"><a href="/express-gestures/Express-Gestures.dmg" download>
+  <h2 id="fin-h"><span data-l="es">Descargar para Mac</span><span data-l="en">Download for Mac</span></h2>
+  <p class="lead"><span data-l="es">Express Gestures 1.0.6, gratis.</span><span data-l="en">Express Gestures 1.0.6, free.</span></p>
+</a></section>
 </main>
-
-<footer class="foot">
-  <div class="foot__top">
-    <p class="foot__brand"><img src="../assets/marca/sscg-logo-mono-negro.svg" alt="SSCG" width="150" height="32"><span data-i18n="ft.desc">Apps para iPhone, Apple Watch y Mac</span></p>
-    <a class="tlink" href="#titulo" data-i18n="ft.top">Volver arriba</a>
-  </div>
-  <a class="foot__mail" href="mailto:sscg.tech@gmail.com?subject=Express%20Gestures"><span>sscg.tech</span><span>@gmail.com</span></a>
-  <div class="foot__meta">
-    <span><a class="tlink" href="../" data-i18n="ft.apps">Todas las apps</a> · <a class="tlink" href="#privacidad" data-i18n="ft.priv">Privacidad</a> · <a class="tlink" href="../terminos/" data-i18n="ft.terms">Términos de uso</a></span>
-    <span>© 2026 SSCG LLC</span>
-  </div>
-</footer>
-
-<script src="eg.en.js"></script>
-<script src="../assets/sscg.js"></script>
-<script src="eg.js"></script>
+<footer class="pie"><p><span data-l="es">Express Gestures es una app de SSCG, hecha en Argentina.</span><span data-l="en">Express Gestures is an SSCG app, made in Argentina.</span></p><nav aria-label="Legal"><a href="/"><span data-l="es">Todas las apps</span><span data-l="en">All apps</span></a><a href="/terminos/"><span data-l="es">Términos</span><span data-l="en">Terms</span></a><a href="mailto:sscg.tech@gmail.com?subject=Express%20Gestures">sscg.tech@gmail.com</a></nav><p>© 2026 SSCG LLC</p></footer>
+<script src="/express-gestures/eg.en.js?v=2026-12-14" defer></script>
+<script src="/express-gestures/eg.js?v=2026-12-14" defer></script>
 </body>
 </html>
