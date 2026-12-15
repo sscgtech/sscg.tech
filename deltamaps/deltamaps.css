@@ -1,0 +1,93 @@
+/* Delta Maps. Idea: el agua como camino. El río de verdad (dron de Santi) y el tiempo que tardás según tu embarcación. */
+:root{--azul:#0B2350;--verde-giro:#0B7A3B;--celeste:#D7ECF8;--agua:#3E8EDE;--naranja:#FF8A1F}
+/* primera pantalla */
+.dh{position:relative;min-height:100svh;display:grid;grid-template-rows:1fr auto;isolation:isolate;color:#fff;overflow:hidden}
+.dh__v{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.dh::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgb(11 35 80/.5),rgb(11 35 80/.08) 40%,rgb(11 35 80/.7))}
+.dh h1{align-self:start;padding:96px var(--m) 0;font-size:min(17.5vw,34svh);line-height:.8;display:flex;align-items:flex-end;gap:.06em;flex-wrap:wrap}
+.dh h1 img{width:.5em;height:.5em;border-radius:22%;margin-bottom:.06em}
+.dh__b{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px 40px;align-items:end;padding:0 var(--m) var(--m)}
+.dh__b .lead{max-width:30ch;margin-bottom:22px}
+.giro{display:flex;gap:18px;align-items:center;background:var(--verde-giro);color:#fff;border-radius:20px;padding:18px 28px 18px 20px;max-width:min(460px,100%)}
+.giro b{display:block;font-size:clamp(2.2rem,4vw,3.4rem);line-height:1;font-weight:700;font-variant-numeric:tabular-nums}.giro span{font-size:1.15rem;line-height:1.25;font-weight:500}.giro svg{flex:none}
+
+/* cuánto tardás */
+.tarda{background:var(--celeste);color:var(--neg);padding:clamp(80px,12svh,140px) 0}
+.tarda__g{display:grid;grid-template-columns:minmax(0,58fr) minmax(0,42fr);gap:clamp(28px,4vw,72px);align-items:center}
+.tarda__c{display:grid;gap:24px}.tarda__c>p{max-width:44ch}
+.elige{display:grid;gap:14px}
+.elige div{display:flex;flex-wrap:wrap;gap:10px}
+.elige button{min-height:54px;padding:0 22px;font:600 1.1rem Archivo,sans-serif;background:#fff;color:var(--neg);border:0;cursor:pointer;transition:transform .15s,background-color .15s,color .15s}
+.elige button:hover{background:#eaf3fa}.elige button:active{transform:scale(.96)}
+.elige button[aria-pressed=true]{background:var(--azul);color:#fff}
+.elige button:focus-visible{outline:3px solid var(--naranja);outline-offset:3px}
+.tiempo{font-size:clamp(4.6rem,2rem + 8vw,11rem);font-weight:800;font-stretch:62%;line-height:.82;font-variant-numeric:tabular-nums;color:var(--azul)}
+.tiempo__d{font-size:var(--lead);font-weight:600;line-height:1.25;max-width:32ch}
+.tarda small{font-size:.95rem;line-height:1.4;max-width:52ch}
+.tarda .cel{width:min(100%,380px);justify-self:center}
+
+/* giro a giro */
+.avisos{background:var(--azul);color:#fff;padding:clamp(80px,12svh,140px) 0 0;overflow:hidden}
+.avisos__g{display:grid;grid-template-columns:minmax(0,40fr) minmax(0,32fr) minmax(0,28fr);gap:clamp(24px,3vw,56px);align-items:end}
+.avisos__c{display:grid;gap:22px;align-self:center;padding-bottom:clamp(60px,9svh,110px)}.avisos__c p{max-width:42ch}
+.avisos .cel{border-radius:11% 11% 0 0/5.2% 5.2% 0 0;outline-color:#05070a}
+.reloj{width:220px;border-radius:46px;outline:10px solid #05070a;background:#000;padding:16px;margin-bottom:clamp(60px,9svh,110px);justify-self:center}
+.modos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.modos h3{margin-bottom:6px}
+
+/* el mapa */
+.mapa{padding:clamp(80px,12svh,140px) 0}
+.mapa__g{display:grid;grid-template-columns:minmax(0,28fr) minmax(0,28fr) minmax(0,44fr);gap:clamp(24px,3vw,56px);align-items:center}
+.mapa__c{display:grid;gap:22px}.mapa__c p{max-width:42ch}
+.km{font-size:clamp(5rem,2rem + 9vw,12rem);font-weight:800;font-stretch:62%;line-height:.8;color:var(--agua)}
+
+/* uruguay */
+.uy{background:var(--naranja);color:var(--neg);padding:clamp(80px,12svh,140px) 0}
+.uy__g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,96px);align-items:start}
+.uy__c{display:grid;gap:22px}.uy__c p{max-width:46ch}
+.uy ul{list-style:none;padding:0;display:grid;gap:14px}.uy li{font-size:1.1rem;line-height:1.4;max-width:48ch}
+.uy li b{display:block;font-size:var(--h3);font-weight:700;font-stretch:80%;line-height:1.05}
+
+/* todo lo que hace */
+.todo{background:var(--ink);color:var(--neg);padding:clamp(80px,12svh,140px) 0}
+.todo ul{columns:2;column-gap:clamp(28px,4vw,72px);padding:0;list-style:none;margin-top:clamp(34px,5svh,60px)}
+.todo li{break-inside:avoid;padding:0 0 18px 30px;position:relative;line-height:1.45}
+.todo li::before{content:"";position:absolute;left:0;top:.45em;width:12px;height:12px;border-radius:50%;background:var(--agua)}
+.todo .cel{width:min(100%,320px)}
+.todo__g{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(28px,4vw,72px);align-items:start}
+
+/* precio y antes de salir */
+.precio{background:var(--am);color:var(--neg);padding:clamp(80px,12svh,140px) 0}
+.precio__g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,96px);align-items:end}
+.precio h2{font-size:clamp(4.2rem,1rem + 10vw,12rem)}.precio h2 small{display:block;font-size:.34em;line-height:1;margin-top:.25em}
+.precio__c{display:grid;gap:22px}.precio__c p{max-width:46ch}
+.antes{background:#2A1407;color:#fff;padding:clamp(60px,9svh,110px) 0}
+.antes__g{display:grid;grid-template-columns:minmax(0,34fr) minmax(0,66fr);gap:clamp(28px,4vw,72px);align-items:start}
+.antes p{font-size:var(--lead);line-height:1.3;font-weight:500;max-width:46ch}
+.datos{padding:clamp(80px,12svh,140px) 0 clamp(40px,6svh,80px)}
+.datos__g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px clamp(28px,3vw,56px);margin-top:clamp(34px,5svh,60px)}
+.datos__g h3{margin-bottom:12px}
+
+/* preguntas y cierre (igual que Marea Delta) */
+.faq{padding:clamp(40px,6svh,80px) 0 clamp(80px,12svh,140px)}
+.faq__g{display:grid;grid-template-columns:minmax(0,34fr) minmax(0,66fr);gap:clamp(28px,4vw,72px);align-items:start}
+.faq h2{font-size:clamp(3.4rem,1rem + 5.4vw,7rem)}
+.faq details{background:#161B22;margin-bottom:8px}
+.faq summary{list-style:none;cursor:pointer;padding:20px 64px 20px 24px;font-size:1.25rem;font-weight:600;position:relative;transition:background-color .15s}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:24px;top:50%;transform:translateY(-50%);font-size:1.8rem;font-weight:400;transition:transform .2s}
+.faq details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+.faq summary:hover{background:#1e252e}.faq details p{padding:0 24px 22px;max-width:70ch}
+.ayuda{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:28px}.ayuda a{font-weight:600;text-underline-offset:.25em}
+.otra a{position:relative;display:grid;align-content:end;min-height:72svh;padding:var(--m);color:#fff;text-decoration:none;isolation:isolate;overflow:hidden}
+.otra img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.otra a::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent 30%,rgb(122 85 52/.85))}
+.otra a:hover img{transform:scale(1.04)}.otra h2{font-size:min(15vw,10rem)}.otra p{max-width:40ch;margin-top:14px}
+
+@media(max-width:860px){
+.dh h1{padding-top:84px;font-size:19vw}.dh h1 img{display:none}.dh__b{grid-template-columns:minmax(0,1fr)}.dh__b .giro{order:-1}
+.tarda__g,.uy__g,.precio__g,.antes__g,.faq__g,.todo__g{grid-template-columns:minmax(0,1fr)}
+.avisos__g{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.avisos__c{grid-column:1/-1;padding-bottom:0}.reloj{width:150px;padding:10px;border-radius:32px;align-self:end}
+.modos{grid-template-columns:minmax(0,1fr)}
+.mapa__g{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.mapa__c{grid-column:1/-1;order:-1}
+.todo ul{columns:1}.datos__g{grid-template-columns:minmax(0,1fr)}}
+.antes strong{display:none}
