@@ -3,48 +3,19 @@
     <channel>
         <title>Express Gestures</title>
         <item>
-            <title>1.0.6</title>
-            <pubDate>Fri, 11 Dec 2026 17:11:50 -0300</pubDate>
-            <sparkle:version>14</sparkle:version>
-            <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
+            <title>1.0.7</title>
+            <pubDate>Mon, 21 Dec 2026 10:58:10 -0300</pubDate>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink>https://sscg.tech/express-gestures/descargas/Express-Gestures-1.0.6.html</sparkle:releaseNotesLink>
-            <enclosure url="https://sscg.tech/express-gestures/descargas/Express-Gestures-1.0.6.zip" length="2074114" type="application/octet-stream" sparkle:edSignature="AVfcrBZDjTiVP5OIg0LttFPles+Sqt5abIG30tRxOzmYvEppqJAReBE1WT/OC92D520S/OJtgBJSES+TpLN7AQ=="/>
+            <sparkle:releaseNotesLink>https://sscg.tech/express-gestures/descargas/Express-Gestures-1.0.7.html</sparkle:releaseNotesLink>
+            <enclosure url="https://sscg.tech/express-gestures/descargas/Express-Gestures-1.0.7.zip" length="2079770" type="application/octet-stream" sparkle:edSignature="FrfjmxnGlrgOeppbPtachx7rhlrvlDqlN9I5N15KM0r2Bccs7/UOGWOD6zwLdSCXBiA/pnhiH/sIQoqFpML9DQ=="/>
             <sparkle:deltas>
-                <enclosure url="https://sscg.tech/express-gestures/descargas/Express%20Gestures14-12.delta" sparkle:deltaFrom="12" length="65634" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Ie5AThBtkj2UltPrK/RP1bd7B3oouBJB2LiLa4l1uti9DO9zJjEEmPYo/eNxwd9btQBTNRrGJzqFeGQoWPaKCQ=="/>
-                <enclosure url="https://sscg.tech/express-gestures/descargas/Express%20Gestures14-9.delta" sparkle:deltaFrom="9" length="148334" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jU9OODuuMb+smhsBOlHgY6hdCll68OshXEKh+7axOru6lRSvLDIXnx82T/e6UD4xfy+BSsnDGpfA1v2t9Q3QCg=="/>
-                <enclosure url="https://sscg.tech/express-gestures/descargas/Express%20Gestures14-4.delta" sparkle:deltaFrom="4" length="165826" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="rweVxZoH19a15oX2J3xo4dkuTQfW6aA3wqys6WD+zeBPt6EdRvdP43Pmd6+Eq5oSWKKQ6X6sN/CHgY62/u6pBg=="/>
-                <enclosure url="https://sscg.tech/express-gestures/descargas/Express%20Gestures14-2.delta" sparkle:deltaFrom="2" length="306242" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qVvnCaFC2LZ8aSj9f/NeYZpB4HxVhLIWtEj0Lg9pJk4CQCQtdb8QrqA835SYeHfQa7PacqYVHPdCqtmfeYZsBA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0.5</title>
-            <pubDate>Sat, 05 Dec 2026 09:34:13 -0300</pubDate>
-            <sparkle:version>12</sparkle:version>
-            <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://sscg.tech/express-gestures/descargas/Express-Gestures-1.0.5.zip" length="2069839" type="application/octet-stream" sparkle:edSignature="6rIpvu5NXQpVNYpYGNpRJCx9HvhBRHrL7rHQ2Fk/A3JGq7CbmtSYoeEwLmtW1gcLYG4+MQdd+kB3ZFxn/o4eBA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://sscg.tech/express-gestures/descargas/Express%20Gestures12-9.delta" sparkle:deltaFrom="9" length="143434" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+Ydmoysu2teMsDH+m5FqWKjL1tcx+/tTsNjOA4NDaC1YcgWuXD+kz+rpihd4GCZcMZOpwajg8WvOs7GaOnESCw=="/>
-                <enclosure url="https://sscg.tech/express-gestures/descargas/Express%20Gestures12-4.delta" sparkle:deltaFrom="4" length="161250" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="OtNg3O1nNYaFaiAwFg3knE2v166uVCM/vcPZKvGm2pV5V+4Rt+ahFQ3C1nww1Erx6CapcLxaTrzkBpWFzXwcBg=="/>
-                <enclosure url="https://sscg.tech/express-gestures/descargas/Express%20Gestures12-3.delta" sparkle:deltaFrom="3" length="291486" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="izyjC3/+kIPMN/e1A8DT6stlI5shYf3Z/WX5Mda0jPWkcJAsE1FcOTd+X+9PemJgS4frzEj8CHDaqGKb4c3uAw=="/>
-                <enclosure url="https://sscg.tech/express-gestures/descargas/Express%20Gestures12-2.delta" sparkle:deltaFrom="2" length="303966" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="aoQ5EUyOTbF/AZCunjrUGdRuNSCY/rUUOPKfw9ekWOBmRg9qdXaSOl17offSvgDWejSZ8lW3E8OBE5NAwyfjBg=="/>
-                <enclosure url="https://sscg.tech/express-gestures/descargas/Express%20Gestures12-1.delta" sparkle:deltaFrom="1" length="303566" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="WLIyWp62Jv7qz/6btc06aAosxLPN9gz1I/w8DtXr7nSlyPeQ1a78neQdMGNgTOTSAeChYjYR9mdM6NTGdP8uDg=="/>
-            </sparkle:deltas>
-            <sparkle:releaseNotesLink>https://sscg.tech/express-gestures/descargas/Express-Gestures-1.0.5.html</sparkle:releaseNotesLink>
-        </item>
-        <item>
-            <title>1.0.4</title>
-            <pubDate>Sun, 29 Nov 2026 16:37:29 -0300</pubDate>
-            <sparkle:version>9</sparkle:version>
-            <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink>https://sscg.tech/express-gestures/descargas/Express-Gestures-1.0.4.html</sparkle:releaseNotesLink>
-            <enclosure url="https://sscg.tech/express-gestures/descargas/Express-Gestures-1.0.4.zip" length="1993307" type="application/octet-stream" sparkle:edSignature="quFe44yg76JEFX6RRI66uqmv0B62+Cw1I1wDti1+2nN9QToA7F3z5hzP8nKQDOXYB2uanJaTziVDlGweb6OUCw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://sscg.tech/express-gestures/descargas/Express%20Gestures9-4.delta" sparkle:deltaFrom="4" length="79766" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Kq05TnMXDTkWOp4mO9+ZlkIujZeUomioGlP7710B3LBgLBoIZJtbQegu6CbmsCHt7ssPa/cirQDw3r8PK6/iAw=="/>
-                <enclosure url="https://sscg.tech/express-gestures/descargas/Express%20Gestures9-3.delta" sparkle:deltaFrom="3" length="224806" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="TNwUJ76OSuc7TtJ8yDu4K8fmcrmiaITHHDancZQospJnTYPFSM37UJmBCiUIJuK/5LERDTzHmJylfBftj2svDQ=="/>
-                <enclosure url="https://sscg.tech/express-gestures/descargas/Express%20Gestures9-2.delta" sparkle:deltaFrom="2" length="238730" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="fLNnp4XK5A73TbEdqwQ7cLyPrU0yg7XDy/aBdHZbL3udMFywXjrzXs/armI7ynadnj+oogxXuuYEWk3Omlg8Cw=="/>
+                <enclosure url="https://sscg.tech/express-gestures/descargas/Express%20Gestures19-14.delta" sparkle:deltaFrom="14" length="88358" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="aLncV/xMLsca1cXLY2fh0dYTPxtibGk0l7FvSIIjctJKvi3D5DvjaKY5NeSPQKPIxdbR3tsh9+L8RJPtYiZhBg=="/>
+                <enclosure url="https://sscg.tech/express-gestures/descargas/Express%20Gestures19-12.delta" sparkle:deltaFrom="12" length="94466" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8qmZI7bnwsyz6LP2j46AuPSAx1SXrUX1zB+b/LcEibS6gjNYLmEk735cF6HH9I6fUTA9XUJtNRuSUiLq/dGvDA=="/>
+                <enclosure url="https://sscg.tech/express-gestures/descargas/Express%20Gestures19-9.delta" sparkle:deltaFrom="9" length="165718" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="puHpDl+MP8vE/Y2l1EKvnwhH/TvI6iyf0C1UscebYT7vQtYLROCAzYvI2cds8koY7z5IoyVNOvpSnyJy9RRhBw=="/>
+                <enclosure url="https://sscg.tech/express-gestures/descargas/Express%20Gestures19-4.delta" sparkle:deltaFrom="4" length="180254" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="UTLAOOoCQVCT/1HWyvjMw07H5eLdpGlb1hRaml+rBRrOvJ4W4oFDwaPUNeLHS2MqTNVA0InFPflUwgTaXdHLBg=="/>
+                <enclosure url="https://sscg.tech/express-gestures/descargas/Express%20Gestures19-3.delta" sparkle:deltaFrom="3" length="299010" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="g0MxFRvDyuXG2D/LEB2OBoMzaYpzIozDjidtP/JOr0jJrYN11TAtf6IMJtLOZEnI+BjIPN0O/ijTeRTtKqIgCw=="/>
             </sparkle:deltas>
         </item>
     </channel>
