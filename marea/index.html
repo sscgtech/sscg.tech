@@ -143,7 +143,7 @@
      "name": "¿Cuánto cuesta Marea Delta?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Los primeros 7 días son gratis y completos, sin tarjeta. Después, en iPhone y iPad, la altura actual de una zona sigue gratis; el resto es con Marea Delta Pro: US$1,99 por mes o US$14,99 por año."
+      "text": "Los primeros 7 días son gratis y completos, sin tarjeta. Después, en iPhone y iPad, la altura actual de una zona y las cámaras del río siguen gratis; el resto es con Marea Delta Pro: US$1,99 por mes o US$14,99 por año."
      }
     },
     {
@@ -184,6 +184,14 @@
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "La tarjeta «Este finde» muestra un gráfico por día con la altura más alta y la más baja, viento y lluvia, desde el viernes y con el lunes si es feriado. Si lo activás en Alertas, te avisa los viernes a las 18 h. También hay un widget «Este finde»."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Tiene cámaras del río?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí, en iPhone y iPad, y son gratis. Cámaras del río en Braga y Del Guazú – Brazo Largo. Son de la Administración General de Puertos (AGP): pueden cortarse o llegar atrasadas."
      }
     },
     {
@@ -231,7 +239,7 @@
      "name": "How much does Marea Delta cost?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "The first 7 days are free and complete, no card needed. After that, on iPhone and iPad, the current level for one area stays free; everything else needs Marea Delta Pro: US$1.99 a month or US$14.99 a year."
+      "text": "The first 7 days are free and complete, no card needed. After that, on iPhone and iPad, the current level for one area and the river cameras stay free; everything else needs Marea Delta Pro: US$1.99 a month or US$14.99 a year."
      }
     },
     {
@@ -276,6 +284,14 @@
     },
     {
      "@type": "Question",
+     "name": "Does it have river cameras?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, on iPhone and iPad, and they are free. River cameras at Braga and Del Guazú – Brazo Largo. They belong to Argentina's port administration (AGP) and may go offline or run behind."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "Does it work on iPad and Apple Watch?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -298,8 +314,8 @@
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preload" href="/assets/md/rio.jpg" as="image">
 <link rel="preload" href="/assets/fuentes/Archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/app.css?v=2026-12-15">
-<link rel="stylesheet" href="/marea/marea.css?v=2026-12-15">
+<link rel="stylesheet" href="/assets/app.css?v=2026-12-21">
+<link rel="stylesheet" href="/marea/marea.css?v=2026-12-21">
 </head>
 <body>
 <header class="nav">
@@ -375,6 +391,7 @@
       <p class="lead"><span data-l="es">Las escalas que publica el INA, en un mapa y comparadas entre sí.</span><span data-l="en">The gauges INA publishes, on one map and side by side.</span></p>
       <ul class="zonas"><li>Rosario</li><li>Villa Constitución</li><li>San Nicolás</li><li>San Pedro</li><li>Zárate</li><li>Escobar</li><li>Tigre</li><li>San Fernando</li><li>Buenos Aires</li><li>La Plata</li><li>Gualeguaychú</li><li>Nueva Palmira</li><li>Colonia*</li></ul>
       <p><span data-l="es">*Colonia se estima con Pilote Norden. Donde el INA no publica pronóstico por hora, la app lo estima con una escala cercana cuando hay lecturas suficientes, y lo dice en pantalla. Cada zona muestra también la temperatura del aire y la estimada del agua.</span><span data-l="en">*Colonia is estimated from Pilote Norden. Where INA doesn't publish an hourly forecast, the app estimates it from a nearby gauge when there are enough readings, and says so on screen. Each area also shows the air temperature and an estimated water temperature.</span></p>
+      <p><span data-l="es">En iPhone y iPad también ves las cámaras del río en Braga y Del Guazú – Brazo Largo. Son de la Administración General de Puertos (AGP): pueden cortarse o llegar atrasadas. Y en el mapa, un botón te muestra dónde estás.</span><span data-l="en">On iPhone and iPad you can also see the river cameras at Braga and Del Guazú – Brazo Largo. They belong to Argentina's port administration (AGP) and may go offline or run behind. And on the map, a button shows where you are.</span></p>
     </div>
     <img class="cel" src="/assets/md/mapa-es.jpg" data-en-src="/assets/md/mapa-en.jpg" width="620" height="1347" loading="lazy" alt="El mapa del Delta en Marea Delta, con la altura de cada escala" data-en-alt="The Delta map in Marea Delta, with the level at each gauge">
     <img class="cel" src="/assets/md/inicio-es.jpg" data-en-src="/assets/md/inicio-en.jpg" width="620" height="1347" loading="lazy" alt="El inicio de Marea Delta, con tus lugares y tu zona" data-en-alt="Marea Delta's home screen, with your places and your area">
@@ -398,7 +415,7 @@
     <h2 id="pr-h"><span data-l="es">7 días gratis</span><span data-l="en">7 days free</span><small><span data-l="es">Después, US$1,99 por mes</span><span data-l="en">Then US$1.99 a month</span></small></h2>
     <div class="precio__c" data-e>
       <p class="lead"><span data-l="es">O US$14,99 por año. Sin tarjeta para la prueba.</span><span data-l="en">Or US$14.99 a year. No card for the trial.</span></p>
-      <p><span data-l="es">La descarga es gratis y los primeros 7 días son completos, desde la primera vez que abrís la app. Después, en iPhone y iPad, la altura actual de una zona sigue gratis; el resto es con Marea Delta Pro: US$1,99 por mes o US$14,99 por año (o su equivalente en tu moneda), y se renueva sola hasta que la canceles. Si pagás la suscripción de Delta Maps Pro, Marea Delta Pro ya está incluida (la prueba gratis de Delta Maps no la incluye).</span><span data-l="en">The download is free and the first 7 days are complete, from the first time you open the app. After that, on iPhone and iPad, the current level for one area stays free; everything else needs Marea Delta Pro: US$1.99 a month or US$14.99 a year (or the equivalent in your currency), and it renews automatically until you cancel. If you pay for a Delta Maps Pro subscription, Marea Delta Pro is already included (the Delta Maps free trial does not include it).</span></p>
+      <p><span data-l="es">La descarga es gratis y los primeros 7 días son completos, desde la primera vez que abrís la app. Después, en iPhone y iPad, la altura actual de una zona y las cámaras del río siguen gratis; el resto es con Marea Delta Pro: US$1,99 por mes o US$14,99 por año (o su equivalente en tu moneda), y se renueva sola hasta que la canceles. Si pagás la suscripción de Delta Maps Pro, Marea Delta Pro ya está incluida (la prueba gratis de Delta Maps no la incluye).</span><span data-l="en">The download is free and the first 7 days are complete, from the first time you open the app. After that, on iPhone and iPad, the current level for one area and the river cameras stay free; everything else needs Marea Delta Pro: US$1.99 a month or US$14.99 a year (or the equivalent in your currency), and it renews automatically until you cancel. If you pay for a Delta Maps Pro subscription, Marea Delta Pro is already included (the Delta Maps free trial does not include it).</span></p>
       <p class="acc"><a class="btn btn--n" href="https://apps.apple.com/app/id6829074315"><span data-l="es">Descargar Marea Delta</span><span data-l="en">Download Marea Delta</span></a></p>
     </div>
   </div>
@@ -410,7 +427,7 @@
     <div class="datos__g">
       <div><h3><span data-l="es">Para quién es</span><span data-l="en">Who it is for</span></h3><p><span data-l="es">Para quien vive, tiene casa o navega en el Delta y en la costa: isleños, clubes, guarderías, pescadores y quien tiene que decidir si sale o si sube las cosas antes de una crecida.</span><span data-l="en">For people who live, own a house or go boating in the Delta and along the riverside: island residents, clubs, marinas, anglers and anyone deciding whether to go out or move things up before a flood.</span></p></div>
       <div><h3><span data-l="es">En qué se diferencia</span><span data-l="en">What makes it different</span></h3><p><span data-l="es">Junta en una pantalla lo que el INA publica por separado y lo pasa a tu zona. Sin cuentas y sin publicidad dentro de la app. No usamos el identificador de publicidad del iPhone. Para medir nuestros anuncios, la app le avisa a Meta, de forma limitada, cuándo la abrís y si te suscribís; lo podés apagar en Acerca de. Más detalle en la <a href="/marea/privacidad/">política de privacidad</a>.</span><span data-l="en">It puts what INA publishes separately on one screen and brings it to your area. No accounts and no ads in the app. We do not use the iPhone advertising identifier. To measure our ads, the app tells Meta, in a limited way, when you open it and if you subscribe; you can turn this off in About. More in the <a href="/marea/privacidad/">privacy policy</a>.</span></p></div>
-      <div><h3><span data-l="es">De dónde salen los datos</span><span data-l="en">Where the data comes from</span></h3><p><span data-l="es">Información pública del Instituto Nacional del Agua (INA), que también publica lecturas de Prefectura Naval Argentina, la CARP, la CARU y la Red Hidrológica Nacional. El viento y la lluvia del finde son del pronóstico del Servicio Meteorológico Nacional (SMN).</span><span data-l="en">Public information from Argentina's Instituto Nacional del Agua (INA), which also publishes readings from the Coast Guard (Prefectura Naval), CARP, CARU and the National Hydrological Network. Weekend wind and rain come from the forecast by Argentina's National Weather Service (SMN).</span></p><p><span data-l="es">Marea Delta es una app independiente: no está asociada al INA ni a ningún organismo oficial. No reemplaza las cartas náuticas ni los avisos de Prefectura. Ante alertas oficiales, seguí siempre las indicaciones de las autoridades.</span><span data-l="en">Marea Delta is an independent app: it is not affiliated with INA or any official agency. It does not replace nautical charts or Coast Guard notices. When there are official alerts, always follow the authorities' instructions.</span></p></div>
+      <div><h3><span data-l="es">De dónde salen los datos</span><span data-l="en">Where the data comes from</span></h3><p><span data-l="es">Información pública del Instituto Nacional del Agua (INA), que también publica lecturas de Prefectura Naval Argentina, la CARP, la CARU y la Red Hidrológica Nacional. El viento y la lluvia del finde son del pronóstico del Servicio Meteorológico Nacional (SMN). Las cámaras son de la Administración General de Puertos (AGP). Ubicación de las escalas: INA y © <a href="https://www.openstreetmap.org/copyright">colaboradores de OpenStreetMap</a>.</span><span data-l="en">Public information from Argentina's Instituto Nacional del Agua (INA), which also publishes readings from the Coast Guard (Prefectura Naval), CARP, CARU and the National Hydrological Network. Weekend wind and rain come from the forecast by Argentina's National Weather Service (SMN). The cameras belong to the port administration (AGP). Gauge locations: INA and © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</span></p><p><span data-l="es">Marea Delta es una app independiente: no está asociada al INA, al SMN, a AGP ni a ningún organismo oficial. No reemplaza las cartas náuticas ni los avisos de Prefectura. Ante alertas oficiales, seguí siempre las indicaciones de las autoridades.</span><span data-l="en">Marea Delta is an independent app: it is not affiliated with INA, SMN, AGP or any official agency. It does not replace nautical charts or Coast Guard notices. When there are official alerts, always follow the authorities' instructions.</span></p></div>
     </div>
   </div>
 </section>
@@ -423,24 +440,26 @@
 <details><summary>¿Qué es Marea Delta?</summary><p>Una app para iPhone, iPad y Apple Watch que muestra la altura del río y el pronóstico por hora en el Delta del Paraná, con alertas antes de que suba el agua.</p></details>
 <details><summary>¿Qué zonas cubre?</summary><p>De Rosario a Buenos Aires, incluido el Delta del Paraná (por ejemplo Tigre), y también La Plata, Gualeguaychú y, en Uruguay, Nueva Palmira y Colonia. Son escalas que publica el INA, salvo Colonia, que la app estima con la de Pilote Norden.</p></details>
 <details><summary>¿De dónde salen los datos?</summary><p>Del Instituto Nacional del Agua (INA), que también publica lecturas de Prefectura Naval Argentina, la CARP, la CARU y la Red Hidrológica Nacional. Pilote Norden es de la CARP, Nueva Palmira de la CARU y Vuelta de Obligado de la Red Hidrológica Nacional. En la app, Colonia se estima con Pilote Norden. Donde el INA no publica pronóstico por hora, la app lo estima con una escala cercana cuando hay lecturas suficientes, y lo indica. El viento y la lluvia del finde son del pronóstico del Servicio Meteorológico Nacional (SMN).</p></details>
-<details><summary>¿Cuánto cuesta Marea Delta?</summary><p>Los primeros 7 días son gratis y completos, sin tarjeta. Después, en iPhone y iPad, la altura actual de una zona sigue gratis; el resto es con Marea Delta Pro: US$1,99 por mes o US$14,99 por año.</p></details>
+<details><summary>¿Cuánto cuesta Marea Delta?</summary><p>Los primeros 7 días son gratis y completos, sin tarjeta. Después, en iPhone y iPad, la altura actual de una zona y las cámaras del río siguen gratis; el resto es con Marea Delta Pro: US$1,99 por mes o US$14,99 por año.</p></details>
 <details><summary>¿Me avisa si viene una crecida?</summary><p>Sí. Elegís una altura y la app te avisa si el pronóstico marca que el agua la va a pasar, aunque la tengas cerrada.</p></details>
 <details><summary>¿Tiene widget?</summary><p>Sí, widgets para la pantalla de inicio con la altura y lo que viene, y uno de «Este finde».</p></details>
 <details><summary>¿Me avisa si baja el agua en mi amarra?</summary><p>Sí, con Mi amarra: guardás el agua mínima de tu amarra y la app te avisa antes de que el río baje de ahí.</p></details>
 <details><summary>¿Puedo preguntarle a Siri cómo está el río?</summary><p>Sí. Preguntale a Siri «¿Cómo está el río en Marea Delta?». También podés usar la altura en la app Atajos.</p></details>
 <details><summary>¿Cómo va a estar el río el fin de semana?</summary><p>La tarjeta «Este finde» muestra un gráfico por día con la altura más alta y la más baja, viento y lluvia, desde el viernes y con el lunes si es feriado. Si lo activás en Alertas, te avisa los viernes a las 18 h. También hay un widget «Este finde».</p></details>
+<details><summary>¿Tiene cámaras del río?</summary><p>Sí, en iPhone y iPad, y son gratis. Cámaras del río en Braga y Del Guazú – Brazo Largo. Son de la Administración General de Puertos (AGP): pueden cortarse o llegar atrasadas.</p></details>
 <details><summary>¿Funciona en iPad y Apple Watch?</summary><p>Sí. Es para iPhone y iPad con iOS o iPadOS 18 o posterior, y para Apple Watch con watchOS 10 o posterior. La misma suscripción vale en los tres con la misma cuenta de Apple.</p></details>
 <details><summary>¿En qué se diferencia de Delta Maps?</summary><p>Marea Delta es para saber cuánto sube o baja el río. Delta Maps es el mapa para navegar y llegar por agua. La suscripción paga de Delta Maps Pro incluye Marea Delta Pro.</p></details>
 </div><div data-l="en">
 <details><summary>What is Marea Delta?</summary><p>An iPhone, iPad and Apple Watch app that shows the river level and hourly forecast in the Paraná Delta (Argentina), with alerts before the water rises.</p></details>
 <details><summary>Which areas does it cover?</summary><p>From Rosario to Buenos Aires, including the Paraná Delta (for example Tigre), plus La Plata, Gualeguaychú and, in Uruguay, Nueva Palmira and Colonia. These are gauges INA publishes, except Colonia, which the app estimates from the Pilote Norden gauge.</p></details>
 <details><summary>Where does the data come from?</summary><p>From Argentina's Instituto Nacional del Agua (INA), which also publishes readings from the Coast Guard (Prefectura Naval), CARP, CARU and the National Hydrological Network. Pilote Norden belongs to CARP, Nueva Palmira to CARU and Vuelta de Obligado to the National Hydrological Network. In the app, Colonia is estimated from Pilote Norden. Where INA doesn't publish an hourly forecast, the app estimates it from a nearby gauge when there are enough readings, and says so. Weekend wind and rain come from the forecast by Argentina's National Weather Service (SMN).</p></details>
-<details><summary>How much does Marea Delta cost?</summary><p>The first 7 days are free and complete, no card needed. After that, on iPhone and iPad, the current level for one area stays free; everything else needs Marea Delta Pro: US$1.99 a month or US$14.99 a year.</p></details>
+<details><summary>How much does Marea Delta cost?</summary><p>The first 7 days are free and complete, no card needed. After that, on iPhone and iPad, the current level for one area and the river cameras stay free; everything else needs Marea Delta Pro: US$1.99 a month or US$14.99 a year.</p></details>
 <details><summary>Will it warn me about a flood?</summary><p>Yes. You choose a level and the app alerts you if the forecast says the water will pass it, even with the app closed.</p></details>
 <details><summary>Does it have a widget?</summary><p>Yes, Home Screen widgets with the current level and what is coming, plus a “This weekend” one.</p></details>
 <details><summary>Will it warn me if the water drops at my mooring?</summary><p>Yes, with My mooring (Mi amarra): you save the minimum water your mooring needs and the app alerts you before the river drops below it.</p></details>
 <details><summary>Can I ask Siri about the river?</summary><p>Yes. You can ask Siri about the river in Marea Delta, and use the level in the Shortcuts app.</p></details>
 <details><summary>What will the river be like this weekend?</summary><p>The “This weekend” card shows a chart per day with the highest and lowest level, wind and rain, from Friday on and including Monday if it is a holiday. If you turn it on in Alerts, it notifies you on Fridays at 6 p.m. There is also a “This weekend” widget.</p></details>
+<details><summary>Does it have river cameras?</summary><p>Yes, on iPhone and iPad, and they are free. River cameras at Braga and Del Guazú – Brazo Largo. They belong to Argentina's port administration (AGP) and may go offline or run behind.</p></details>
 <details><summary>Does it work on iPad and Apple Watch?</summary><p>Yes. It is for iPhone and iPad with iOS or iPadOS 18 or later, and for Apple Watch with watchOS 10 or later. The same subscription works on all three with the same Apple Account.</p></details>
 <details><summary>How is it different from Delta Maps?</summary><p>Marea Delta tells you how much the river rises or falls. Delta Maps is the map for boating and getting there by water. The paid Delta Maps Pro subscription includes Marea Delta Pro.</p></details>
 </div></div>
@@ -454,6 +473,6 @@
 </a></section>
 </main>
 <footer class="pie"><p><span data-l="es">Marea Delta es una app de SSCG, hecha en Argentina.</span><span data-l="en">Marea Delta is an SSCG app, made in Argentina.</span></p><nav aria-label="Legal"><a href="/"><span data-l="es">Todas las apps</span><span data-l="en">All apps</span></a><a href="/terminos/"><span data-l="es">Términos</span><span data-l="en">Terms</span></a><a href="mailto:sscg.tech@gmail.com">sscg.tech@gmail.com</a></nav><p>© 2026 SSCG LLC</p></footer>
-<script src="/marea/marea.js?v=2026-12-15" defer></script>
+<script src="/marea/marea.js?v=2026-12-21" defer></script>
 </body>
 </html>
