@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Express Switch · Cambiá de ventana con ⌥Tab en Mac</title>
+<meta name="description" content="Express Switch cambia entre ventanas, no entre apps: ⌥Tab muestra todas tus ventanas por uso reciente, con miniatura, y las cierra, minimiza o acomoda sin soltar el teclado.">
+<meta name="theme-color" content="#0d1117">
+<link rel="icon" href="icono-256.png">
+<link rel="apple-touch-icon" href="icono-256.png">
+<meta property="og:title" content="Express Switch · Cambiá de ventana con ⌥Tab en Mac">
+<meta property="og:description" content="Todas tus ventanas en un ⌥Tab: por uso reciente, con miniatura, de todos los escritorios.">
+<meta property="og:image" content="https://sscg.tech/express-switch/icono.png">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="../assets/sscg.css">
+<link rel="stylesheet" href="sw.css">
+</head>
+<body>
+
+<header class="bar">
+  <a class="bar__mark" href="../"><img src="../assets/marca/sscg-logo-oscuro.svg" alt="SSCG" width="120" height="25"></a>
+  <nav class="bar__links" aria-label="Express Switch">
+    <a class="link" href="#selector" data-i18n="nav.selector">El selector</a>
+    <a class="link" href="#teclas" data-i18n="nav.teclas">Teclas</a>
+    <a class="link" href="#instalar" data-i18n="nav.instalar">Cómo se instala</a>
+    <a class="link" href="#privacidad" data-i18n="nav.priv">Privacidad</a>
+  </nav>
+  <button class="lang" type="button"><b>ES</b> · EN</button>
+  <a class="btn btn--small" href="Express-Switch.dmg" download data-i18n="nav.cta">Descargar</a>
+</header>
+
+<main>
+
+<section class="hero" aria-labelledby="titulo">
+  <div class="hero__text">
+    <div class="hero__app"><img src="icono-256.png" alt="" width="72" height="72"></div>
+    <h1 id="titulo" class="hero__name">Express Switch</h1>
+    <p class="hero__lead" data-i18n="hero.lead">Cambiá de ventana, no de app. <kbd>⌥</kbd> <kbd>Tab</kbd> muestra todas tus ventanas por uso reciente y te lleva a la que elijas.</p>
+    <p class="hero__sig"><span data-i18n="hero.sig">Una app de</span> <span class="sig"><img src="../assets/marca/sscg-isotipo-oscuro.svg" alt="" width="16" height="16">SSCG</span></p>
+    <div class="hero__actions">
+      <a class="btn" href="Express-Switch.dmg" download data-i18n="hero.cta">Descargar para Mac</a>
+      <a class="tlink" href="#instalar" data-i18n="hero.more">Cómo se instala</a>
+    </div>
+    <p class="hero__meta" data-i18n="hero.meta">Gratis · Versión 1.0.0 · macOS 14 Sonoma o posterior · firmada y verificada por Apple</p>
+  </div>
+
+  <figure class="sel" aria-hidden="true">
+    <div class="sel__stage">
+      <div class="sel__half"></div>
+      <div class="sel__panel">
+        <div class="sel__w" style="--c:#3b4a63"><i></i><span></span></div>
+        <div class="sel__w is-on" style="--c:#0e7490"><i></i><span></span></div>
+        <div class="sel__w" style="--c:#5b4b1a"><i></i><span></span></div>
+        <div class="sel__w" style="--c:#4a3b63"><i></i><span></span></div>
+      </div>
+    </div>
+    <figcaption class="sel__lbl"><span class="sel__k">⌥ TAB</span><b class="sel__a" data-i18n="sel.a0">La ventana anterior</b></figcaption>
+  </figure>
+</section>
+
+<section id="selector" class="block" aria-labelledby="selector-t">
+  <h2 id="selector-t" class="block__t" data-in data-i18n="s.t">El selector</h2>
+  <div class="cards">
+    <article class="card" data-in>
+      <p class="card__k" data-i18n="s.k1">Qué muestra</p>
+      <dl class="list">
+        <div><dt data-i18n="s.win">Ventanas</dt><dd data-i18n="s.winp">Cada ventana por separado, en el orden en que las usaste. Dos ventanas del mismo navegador son dos casilleros.</dd></div>
+        <div><dt data-i18n="s.all">De todos lados</dt><dd data-i18n="s.allp">Las de todos los escritorios y las de pantalla completa. Las minimizadas y las de apps ocultas van al final.</dd></div>
+        <div><dt data-i18n="s.look">Miniatura o ícono</dt><dd data-i18n="s.lookp">Elegís ver la miniatura de cada ventana o el ícono de la app bien grande.</dd></div>
+        <div><dt data-i18n="s.apps">Por app</dt><dd data-i18n="s.appsp">Las apps que quieras aparecen como una sola entrada, con sus ventanas apiladas, o no aparecen.</dd></div>
+      </dl>
+    </article>
+    <article class="card" data-in style="--i:1">
+      <p class="card__k" data-i18n="s.k2">Cómo se abre</p>
+      <dl class="list">
+        <div><dt><kbd>⌥</kbd> <kbd>Tab</kbd></dt><dd data-i18n="s.opt">Viene prendido. Un toque rápido cambia a la ventana anterior sin mostrar nada.</dd></div>
+        <div><dt><kbd>⌘</kbd> <kbd>Tab</kbd></dt><dd data-i18n="s.cmd">Opcional, viene apagado. Prendido, reemplaza el selector de apps de macOS.</dd></div>
+        <div><dt data-i18n="s.off">Interruptor</dt><dd data-i18n="s.offp">Se prende y se apaga desde el ícono de la barra de menús. Apagado, no toca ninguna tecla.</dd></div>
+      </dl>
+    </article>
+  </div>
+</section>
+
+<section id="teclas" class="block" aria-labelledby="teclas-t">
+  <h2 id="teclas-t" class="block__t" data-in data-i18n="k.t">Con el selector abierto</h2>
+  <div class="cards">
+    <article class="card" data-in>
+      <p class="card__k" data-i18n="k.k1">Elegir</p>
+      <dl class="list">
+        <div><dt><kbd>Tab</kbd> · <kbd>⇧</kbd> <kbd>Tab</kbd></dt><dd data-i18n="k.tab">Siguiente o anterior, sin soltar el modificador.</dd></div>
+        <div><dt><kbd>←</kbd> <kbd>→</kbd> <kbd>↑</kbd> <kbd>↓</kbd></dt><dd data-i18n="k.arrows">Se mueve entre los casilleros.</dd></div>
+        <div><dt data-i18n="k.rel">Soltar</dt><dd data-i18n="k.relp">Trae adelante la ventana elegida, esté donde esté.</dd></div>
+        <div><dt><kbd>Esc</kbd></dt><dd data-i18n="k.esc">Cancela sin cambiar de ventana.</dd></div>
+        <div><dt data-i18n="k.click">Click</dt><dd data-i18n="k.clickp">También se elige con el cursor. Pasar por encima no cambia lo que elegiste con el teclado.</dd></div>
+      </dl>
+    </article>
+    <article class="card" data-in style="--i:1">
+      <p class="card__k" data-i18n="k.k2">Acomodar sin salir</p>
+      <dl class="list">
+        <div><dt><kbd>W</kbd></dt><dd data-i18n="k.w">Cierra la ventana elegida.</dd></div>
+        <div><dt><kbd>Q</kbd></dt><dd data-i18n="k.q">Sale de la app de esa ventana.</dd></div>
+        <div><dt><kbd>M</kbd></dt><dd data-i18n="k.m">La minimiza.</dd></div>
+        <div><dt><kbd>⇧</kbd> <kbd>↑</kbd></dt><dd data-i18n="k.up">La ventana llena la pantalla.</dd></div>
+        <div><dt><kbd>⇧</kbd> <kbd>←</kbd> <kbd>→</kbd></dt><dd data-i18n="k.half">La manda a esa mitad de la pantalla. El selector queda en la otra mitad para elegir qué va de ese lado.</dd></div>
+      </dl>
+    </article>
+  </div>
+  <p class="block__note" data-in data-i18n="k.note">Si usás Express Gestures, conviven: sus atajos de <kbd>⌃</kbd> <kbd>⌥</kbd> + flechas siguen andando igual.</p>
+</section>
+
+<section id="instalar" class="block" aria-labelledby="instalar-t">
+  <h2 id="instalar-t" class="block__t" data-in data-i18n="in.t">Cómo se instala</h2>
+  <ol class="steps">
+    <li data-in><b>1</b><p data-i18n="in.s1">Abrí el archivo descargado y arrastrá Express Switch a Aplicaciones.</p></li>
+    <li data-in style="--i:1"><b>2</b><p data-i18n="in.s2">Abrila. Aparece el ícono de dos ventanas en la barra de menús.</p></li>
+    <li data-in style="--i:2"><b>3</b><p data-i18n="in.s3">Dale el permiso de Accesibilidad: sin él no puede leer el atajo ni traer las ventanas adelante.</p></li>
+    <li data-in style="--i:3"><b>4</b><p data-i18n="in.s4">Para ver las miniaturas, dale también Grabación de pantalla. Sin ese permiso muestra una lista, o los íconos.</p></li>
+  </ol>
+  <p class="block__note" data-in data-i18n="in.upd">Las actualizaciones llegan solas: una vez por día revisa si hay una versión nueva y te pregunta antes de instalarla. Si usás otro selector de ventanas con <kbd>⌥</kbd> <kbd>Tab</kbd>, cerralo para que no se pisen.</p>
+  <div class="cta" data-in>
+    <a class="btn" href="Express-Switch.dmg" download data-i18n="hero.cta">Descargar para Mac</a>
+  </div>
+</section>
+
+<section id="privacidad" class="block block--narrow" aria-labelledby="privacidad-t">
+  <h2 id="privacidad-t" class="block__t" data-in data-i18n="pr.t">Privacidad</h2>
+  <p data-in data-i18n="pr.p1">Express Switch no junta ni envía ningún dato. Lee el teclado solo para reconocer su atajo y mira tus ventanas solo para mostrártelas, en tu Mac, sin guardar nada.</p>
+  <p data-in data-i18n="pr.p2">La única conexión que hace es revisar una vez por día la lista de versiones en esta página. Se puede apagar en Ajustes › General.</p>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot__top">
+    <p class="foot__brand"><img src="../assets/marca/sscg-logo-mono-negro.svg" alt="SSCG" width="150" height="32"><span data-i18n="ft.desc">Apps para iPhone, Apple Watch y Mac</span></p>
+    <a class="tlink" href="#titulo" data-i18n="ft.top">Volver arriba</a>
+  </div>
+  <a class="foot__mail" href="mailto:sscg.tech@gmail.com?subject=Express%20Switch"><span>sscg.tech</span><span>@gmail.com</span></a>
+  <div class="foot__meta">
+    <span><a class="tlink" href="../" data-i18n="ft.apps">Todas las apps</a> · <a class="tlink" href="#privacidad" data-i18n="ft.priv">Privacidad</a> · <a class="tlink" href="../terminos/" data-i18n="ft.terms">Términos de uso</a></span>
+    <span>© 2026 SSCG LLC</span>
+  </div>
+</footer>
+
+<script src="sw.en.js"></script>
+<script src="../assets/sscg.js"></script>
+<script src="sw.js"></script>
+</body>
+</html>

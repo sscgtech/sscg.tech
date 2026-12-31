@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Express Switch</title>
+        <item>
+            <title>1.0.0</title>
+            <pubDate>Wed, 02 Dec 2026 15:23:27 -0300</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://sscg.tech/express-switch/descargas/Express-Switch-1.0.0.html</sparkle:releaseNotesLink>
+            <enclosure url="https://sscg.tech/express-switch/descargas/Express-Switch-1.0.0.zip" length="1549840" type="application/octet-stream" sparkle:edSignature="DW3H+b6ivHF17bo8Vcacy9+lpP0v20Xc/SmMMfg/4w4lGG5xt6DyImLVckX8MVNmrba5NUt7+ZDOQjbBFwQjBg=="/>
+        </item>
+    </channel>
+</rss>
