@@ -1,0 +1,299 @@
+# SSCG: Marea Delta y Delta Maps, en detalle
+
+Resumen de todas las apps: https://sscg.tech/llms.txt
+
+## Delta Maps (castellano)
+
+Delta Maps es un mapa y navegador GPS para moverte en lancha, velero o kayak por los ríos y arroyos del Delta del Paraná, en Argentina, y para cruzar a Uruguay en lancha o velero. Te dice cómo llegar por agua desde donde estás y te avisa antes de cada giro: por voz con la app abierta, con una notificación si la pantalla está apagada y con vibración en el Apple Watch. Si descargás antes el mapa, también navegás sin conexión.
+
+Página: https://sscg.tech/deltamaps/
+Descarga: https://apps.apple.com/app/id6829074705
+Para: iOS 17 o posterior (iPhone) y watchOS
+Zona: Delta del Paraná y Río de la Plata (Argentina), con cruces a Uruguay: Colonia, Carmelo y Nueva Palmira por los canales de navegación, y Montevideo como cruce de altura con ruta estimada
+
+Precio: La descarga es gratis y los primeros 14 días son de prueba, con todo, sin suscripción ni tarjeta. Después, para seguir usándola, Delta Maps Pro cuesta US$2,99 por mes o US$24,99 por año (o su equivalente en tu moneda). Se cobra en tu cuenta de Apple al suscribirte y se renueva sola, salvo que la canceles al menos 24 horas antes del final del período. Con la suscripción paga incluye Marea Delta Pro; la prueba gratis de 14 días no la incluye.
+
+### Qué hace
+
+- Rutas por agua según tu embarcación (kayak, velero, lancha o rápida), con el tiempo estimado. Si siempre usás la misma, la dejás fija.
+- Vista previa de la ruta completa antes de salir, con minutos, kilómetros y pasos.
+- Avisos de cada giro: voz y vibración con la app abierta, notificación con la pantalla apagada y vibración en el Apple Watch.
+- Más de 4.900 km de ríos y arroyos, con un buscador de lugares y de cursos de agua que entiende aunque escribas con errores.
+- ¿No encontrás un lugar? Abrís el buscador, tocás «Pegar» y usás sus coordenadas o el link de otro mapa para armar la ruta hasta ese punto.
+- Compartir: desde Safari, Google Maps u otra app compartís un punto o un link con Delta Maps y, al abrir Delta Maps, lo ves con «Cómo llegar». Los links cortos necesitan conexión para encontrar la posición.
+- Más de 700 lugares para buscar: muelles, guarderías, paradores, campings, recreos, clubes, alojamientos y almacenes, con surtidores y puestos de Prefectura en el mapa. Confirmá antes si están abiertos.
+- Escribís «nafta» en el buscador y ves las estaciones de servicio del mapa ordenadas por distancia por el agua, con el tiempo en lancha y un botón para ir a la más cercana. Son datos de OpenStreetMap: no sabemos si están abiertas ni si tienen combustible, confirmalo antes de salir.
+- Tocás un paso de la ruta y el mapa se acerca a ese cruce.
+- Sin conexión: descargás antes el mapa del Delta y del Río de la Plata (unos 97 MB) y las rutas y la navegación giro a giro andan con el GPS del teléfono. La altura del río y el pronóstico necesitan conexión para actualizarse.
+- Cruces a Colonia, Carmelo y Nueva Palmira en lancha o velero por los canales de navegación, con boyas y naufragios en el mapa. También Puerto Camacho, Puerto Buena Vista y Riachuelo, los tres en Uruguay, con accesos estimados y de poca profundidad.
+- A Carmelo y Nueva Palmira elegís entre dos caminos: por los ríos principales, el recomendado, o el más corto por arroyos angostos. Ves la distancia y el tiempo de cada uno.
+- Montevideo: cruce de altura con ruta estimada, que no está balizada, y avisos de distancia, combustible y pronóstico.
+- Los tramos estimados se ven en naranja y se avisan por voz. También avisa de río bajo, de poca profundidad en los accesos y del alcance de tu habilitación antes de salir.
+- Altura del río y pronóstico por zona, con alertas cuando sube o baja.
+- Si marcás un punto en agua abierta, lejos de los canales, la app te lo dice y no dibuja una ruta.
+- Velocidad (km/h o nudos) y rumbo en vivo, y zoom al navegar con tu embarcación siempre centrada. También con el teléfono apaisado, en el soporte de la lancha.
+- Favoritos y Casa, también en tus otros aparatos con iCloud.
+- VoiceOver y letra grande en toda la app y en el Apple Watch.
+- Recorridos de las lanchas colectivas 450, 451, 452, 453 y 455 en el mapa: 25 en total, con un color por empresa. Tocás un recorrido o un muelle y ves qué lancha es, con el teléfono de la empresa si lo tenemos. En varios falta dibujar algún desvío. Según las grillas oficiales de 2021 y sin horarios: confirmá con la empresa.
+- Zonas para esquí y wakeboard, remo, vela, windsurf, moto de agua, motonáutica y flyboard, según una disposición de Prefectura de 2014. Puede haber cambiado: confirmá en Prefectura antes de practicar.
+- Botón Filtrar: prendés o apagás las zonas, las colectivas, las Prefecturas, los surtidores y los restaurantes, con el color de cada cosa en el mapa.
+
+### Preguntas frecuentes
+
+**¿Qué es Delta Maps?** Una app para iPhone y Apple Watch con el mapa de los ríos, arroyos y muelles del Delta del Paraná, que te dice cómo llegar por agua y te avisa antes de cada giro. También tiene rutas en lancha o velero a Uruguay.
+
+**¿Sirve para lancha, velero y kayak?** Sí. Elegís tu embarcación y el camino se arma por agua. Para kayak avisa de tramos y de río bajo, y no arma cruces por el Río de la Plata.
+
+**¿Cuánto cuesta Delta Maps?** Los primeros 14 días son gratis y completos, sin tarjeta. Después, US$2,99 por mes o US$24,99 por año. Con la suscripción paga incluye Marea Delta Pro; la prueba gratis no.
+
+**¿Funciona con el Apple Watch?** Sí. El reloj vibra antes de cada giro, así no tenés que mirar el teléfono mientras manejás la lancha.
+
+**¿Me avisa con la pantalla apagada?** Sí, con una notificación en el iPhone y con vibración en el Apple Watch. La voz habla con la app abierta.
+
+**¿Llega a Uruguay?** Sí, en lancha o velero. Arma rutas orientativas por los canales de navegación a Colonia, Carmelo y Nueva Palmira, y un cruce de altura a Montevideo con ruta estimada, que no está balizada. Los accesos a Colonia y Carmelo son estimados. Antes de zarpar, confirmá en Prefectura que tu habilitación alcance y hacé el despacho y los trámites de migraciones.
+
+**¿Tiene los horarios de las lanchas colectivas?** No. Muestra las empresas, los recorridos y los teléfonos que tenemos, sin horarios.
+
+**¿Muestra la altura del río?** Sí: altura y pronóstico por zona, con pronóstico del INA y lecturas diarias de Prefectura que publica el INA, y alertas cuando sube o baja. Necesita conexión para actualizarse. La suscripción paga de Delta Maps Pro incluye además Marea Delta Pro; la prueba gratis no.
+
+**¿Qué zona cubre el mapa?** El Delta del Paraná, de San Isidro y Tigre a Escobar, Campana, Zárate, San Pedro y Ramallo, con más de 4.900 km de ríos y arroyos, y el Río de la Plata hasta Colonia, Carmelo, Nueva Palmira y Montevideo.
+
+**¿Qué recorrido hacen las lanchas colectivas del Delta?** Delta Maps dibuja en el mapa 25 recorridos de las líneas 450, 451, 452, 453 y 455, de las empresas Jilguero, Interisleña, Líneas Delta Argentino y Pflugger, con un color por empresa. Tocás un recorrido o un muelle y ves qué lancha es, con el teléfono de la empresa si lo tenemos. En varios falta dibujar algún desvío. Salen de las grillas oficiales de 2021 y no incluyen horarios: confirmá con la empresa antes de viajar.
+
+**¿Puedo ir a un punto que me mandaron por mensaje?** Sí. Copiás las coordenadas o el link del mapa, abrís el buscador de Delta Maps y tocás «Pegar», o usás Compartir y elegís Delta Maps. El punto aparece con «Cómo llegar». Los links cortos necesitan conexión para encontrar la posición.
+
+**¿Hay un navegador GPS para lancha en el Delta?** Sí, Delta Maps. Elegís el destino y te guía por ríos y arroyos con el GPS del iPhone, con avisos de cada giro por voz y en el Apple Watch. Es una ayuda y no reemplaza la carta náutica.
+
+**¿Cómo ir en lancha de Tigre a Carmelo?** Delta Maps te muestra dos caminos: por los ríos principales, el recomendado (unos 85 km, cerca de 2 h 50 min a 30 km/h, sin contar viento, olas ni carga de combustible), o uno más corto por arroyos angostos (unos 77 km), sin recorridos que lo confirmen. Los dos cruzan unos 15 km de agua abierta en el Río de la Plata. El acceso a Carmelo es estimado, angosto y de poca profundidad: mirá la altura del río antes de entrar y llevá la carta náutica.
+
+**¿Cuál es la ruta en lancha de Tigre a Colonia?** Delta Maps la arma por los canales de navegación Emilio Mitre y Martín García: son unos 120 km desde Tigre, contra unos 67 km en línea recta. No marca el cruce directo porque fuera de los canales hay bancos sin balizar. El acceso final a Colonia es estimado. Calculá el combustible para toda la distancia y llevá la carta náutica.
+
+**¿Se puede ir en lancha a Montevideo con Delta Maps?** La app muestra un cruce de altura con ruta estimada, que no está balizada: desde Tigre son más de 300 km. La habilitación de Timonel no alcanza; confirmá en Prefectura cuál necesitás. Salí con pronóstico favorable, reserva de combustible y carta náutica.
+
+**¿Dónde cargo nafta en el Delta?** En Delta Maps escribís «nafta» en el buscador y ves las estaciones de servicio del mapa ordenadas por distancia por el agua desde donde estás, con el tiempo en lancha, y un botón para ir a la más cercana. Son datos de OpenStreetMap: no sabemos si están abiertas ni si tienen combustible. Confirmalo antes de salir.
+
+**¿Hay un mapa del Delta sin internet?** Sí. En Delta Maps descargás antes, con conexión, el mapa del Delta y del Río de la Plata (unos 97 MB). Después, las rutas y la navegación giro a giro andan sin conexión, con el GPS del teléfono. Si la señal es débil y el mapa no carga, prendé «Usar el mapa descargado» en Capas. La altura del río y el pronóstico necesitan conexión para actualizarse.
+
+**¿Reemplaza las cartas náuticas?** No. Es una ayuda para orientarte: no conoce profundidades, puentes ni obstáculos, y no reemplaza la carta náutica, la señalización ni las indicaciones de Prefectura.
+
+**¿Está para Android?** Todavía no: por ahora es para iPhone y Apple Watch.
+
+Antes de salir: Delta Maps es una ayuda para orientarte. No reemplaza las cartas náuticas, la señalización ni las indicaciones de Prefectura Naval Argentina. No conoce profundidades, puentes ni obstáculos. Las rutas del Río de la Plata son orientativas: navegá siempre dentro del balizamiento y con carta náutica. Vos decidís por dónde pasar.
+
+Mapa con datos de OpenStreetMap. Altura del río del Instituto Nacional del Agua (INA). La app está en castellano.
+
+## Delta Maps (English)
+
+Delta Maps is a map and GPS navigator for getting around the rivers and streams of the Paraná Delta, in Argentina, by motorboat, sailboat or kayak, and for crossing to Uruguay by motorboat or sailboat. It gives you directions by water from where you are and alerts you before every turn: by voice with the app open, with a notification when the screen is off and with a buzz on your Apple Watch. If you download the map first, you can also navigate offline.
+
+Page: https://sscg.tech/en/deltamaps/
+Download: https://apps.apple.com/app/id6829074705
+For: iOS 17 or later (iPhone) and watchOS
+Area: Paraná Delta and Río de la Plata (Argentina), with crossings to Uruguay: Colonia, Carmelo and Nueva Palmira along the navigation channels, and Montevideo as an offshore crossing on an estimated route
+
+Price: The download is free and the first 14 days are a full trial, with no subscription or card. After that, to keep using it, Delta Maps Pro costs US$2.99 a month or US$24.99 a year (or the equivalent in your currency). It is charged to your Apple Account when you subscribe and renews automatically unless you cancel at least 24 hours before the end of the period. The paid subscription includes Marea Delta Pro; the 14-day free trial does not.
+
+### What it does
+
+- Routes by water for your boat (kayak, sailboat, motorboat or fast boat), with estimated time. If you always use the same one, you can keep it set.
+- Preview of the whole route before you leave, with minutes, kilometers and steps.
+- Alerts before every turn: voice and haptics with the app open, a notification when the screen is off and a buzz on Apple Watch.
+- More than 4,900 km of rivers and streams, with search for places and waterways that understands typos.
+- Can't find a place? Open the search box, tap «Pegar» (paste) and use its coordinates or a link from another map to get a route to that point.
+- Share: from Safari, Google Maps or another app, share a point or a link with Delta Maps, and when you open Delta Maps you see it with “Cómo llegar” (directions). Short links need a connection to find the location.
+- More than 700 places to search: docks, boat storage, riverside restaurants, campsites, clubs, lodging and island stores, with fuel docks and Coast Guard (Prefectura) posts on the map. Check that they are open first.
+- Type «nafta» (fuel) in the search box to see the map's fuel stations sorted by distance by water, with the time by boat and a button to go to the nearest one. The data comes from OpenStreetMap: we do not know if they are open or have fuel, so check before you leave.
+- Tap a step of the route and the map zooms to that junction.
+- Offline: download the map of the Delta and the Río de la Plata first (about 97 MB), and routes and turn-by-turn navigation work with the phone's GPS. River level and forecast need a connection to update.
+- Crossings to Colonia, Carmelo and Nueva Palmira by motorboat or sailboat along the navigation channels, with buoys and wrecks on the map. Also Puerto Camacho, Puerto Buena Vista and Riachuelo, all in Uruguay, with estimated, shallow approaches.
+- To Carmelo and Nueva Palmira you choose between two routes: along the main rivers, the recommended one, or a shorter one through narrow streams. You see the distance and time of each.
+- Montevideo: an offshore crossing on an estimated route, which is not marked with buoys, with distance, fuel and forecast warnings.
+- Estimated sections are shown in orange and announced by voice. It also warns about low water, shallow harbor approaches and the limits of your boating license before you leave.
+- River level and forecast by area, with alerts when it rises or falls.
+- If you mark a point in open water, far from the channels, the app tells you and does not draw a route.
+- Live speed (km/h or knots) and heading, and zoom while navigating with your boat always centered. It also works with the phone sideways, in the boat mount.
+- Favorites and Home, synced to your other devices with iCloud.
+- VoiceOver and larger text throughout the app and on Apple Watch.
+- Routes of passenger launches 450, 451, 452, 453 and 455 on the map: 25 in total, one color per company. Tap a route or a dock to see which launch it is, with the company's phone number when we have it. Several are missing a detour. Based on the official 2021 schedules, no timetables: check with the company.
+- Areas for water skiing and wakeboarding, rowing, sailing, windsurfing, jet skis, powerboating and flyboarding, from a 2014 Coast Guard (Prefectura) regulation. It may have changed: check with Prefectura before you go.
+- Filter button: show or hide the sports areas, passenger launches, Coast Guard posts, fuel docks and restaurants, with the color each one has on the map.
+
+### Frequently asked questions
+
+**What is Delta Maps?** An iPhone and Apple Watch app with a map of the rivers, streams and docks of the Paraná Delta (Argentina) that gives you directions by water and alerts you before every turn. It also has motorboat and sailboat routes to Uruguay.
+
+**Does it work for motorboats, sailboats and kayaks?** Yes. You pick your boat and the route is planned by water. For kayaks it warns about sections and low water, and it does not plan crossings of the Río de la Plata.
+
+**How much does Delta Maps cost?** The first 14 days are free and complete, no card needed. After that, US$2.99 a month or US$24.99 a year. The paid subscription includes Marea Delta Pro; the free trial does not.
+
+**Does it work with Apple Watch?** Yes. The watch buzzes before every turn, so you don't have to look at your phone while driving the boat.
+
+**Does it alert me with the screen off?** Yes, with a notification on the iPhone and a buzz on the Apple Watch. Voice works with the app open.
+
+**Does it reach Uruguay?** Yes, by motorboat or sailboat. It plans guidance routes along the navigation channels to Colonia, Carmelo and Nueva Palmira, and an offshore crossing to Montevideo on an estimated route that is not marked with buoys. The approaches to Colonia and Carmelo are estimated. Before leaving, confirm with Prefectura that your boating license covers the trip and complete the departure and immigration paperwork.
+
+**Does it have passenger launch timetables?** No. It shows the companies, the routes and the phone numbers we have, without timetables.
+
+**Does it show the river level?** Yes: level and forecast by area, with INA's forecast and daily Coast Guard (Prefectura) readings published by INA, and alerts when it rises or falls. It needs a connection to update. The paid Delta Maps Pro subscription also includes Marea Delta Pro; the free trial does not.
+
+**What area does the map cover?** The Paraná Delta, from San Isidro and Tigre to Escobar, Campana, Zárate, San Pedro and Ramallo, with more than 4,900 km of rivers and streams, and the Río de la Plata to Colonia, Carmelo, Nueva Palmira and Montevideo.
+
+**What routes do the Paraná Delta passenger launches run?** Delta Maps draws 25 routes of lines 450, 451, 452, 453 and 455, run by Jilguero, Interisleña, Líneas Delta Argentino and Pflugger, with one color per company. Tap a route or a dock to see which launch it is, with the company's phone number when we have it. Several are missing a detour. They come from the official 2021 schedules and include no timetables: check with the company before you travel.
+
+**Can I go to a location someone sent me?** Yes. Copy the coordinates or the map link, open the search box in Delta Maps and tap «Pegar» (paste), or use Share and pick Delta Maps. The point shows up with “Cómo llegar” (directions). Short links need a connection to find the location.
+
+**Is there a GPS navigator for boats in the Paraná Delta?** Yes, Delta Maps. You pick a destination and it guides you along rivers and streams with the iPhone's GPS, with turn alerts by voice and on Apple Watch. It is an aid and does not replace nautical charts.
+
+**How do I get from Tigre to Carmelo by boat?** Delta Maps shows you two routes: along the main rivers, the recommended one (about 85 km, around 2 h 50 min at 30 km/h, not counting wind, waves or refueling), or a shorter one through narrow streams (about 77 km), with no recorded trips confirming it. Both cross about 15 km of open water on the Río de la Plata. The approach to Carmelo is estimated, narrow and shallow: check the river level before entering and carry a nautical chart.
+
+**What is the boat route from Tigre to Colonia?** Delta Maps plans it along the Emilio Mitre and Martín García navigation channels: about 120 km from Tigre, versus about 67 km in a straight line. It does not show the direct crossing because there are unmarked sandbanks outside the channels. The final approach to Colonia is estimated. Plan fuel for the whole distance and carry a nautical chart.
+
+**Can I go to Montevideo by boat with Delta Maps?** The app shows an offshore crossing on an estimated route that is not marked with buoys: more than 300 km from Tigre. An Argentine Timonel license is not enough; confirm with Prefectura which one you need. Leave with a favorable forecast, reserve fuel and a nautical chart.
+
+**Where can I get fuel by boat in the Paraná Delta?** In Delta Maps, type «nafta» (fuel) in the search box to see the map's fuel stations sorted by distance by water from where you are, with the time by boat, and a button to go to the nearest one. The data comes from OpenStreetMap: we do not know if they are open or have fuel. Check before you leave.
+
+**Is there an offline map of the Paraná Delta?** Yes. In Delta Maps you download the map of the Delta and the Río de la Plata first, while connected (about 97 MB). After that, routes and turn-by-turn navigation work offline, using the phone's GPS. If the signal is weak and the map does not load, turn on “Usar el mapa descargado” (use the downloaded map) under Capas (layers). River level and forecast need a connection to update.
+
+**Does it replace nautical charts?** No. It is an aid to find your way: it does not know depths, bridges or obstacles, and it does not replace nautical charts, waterway signs or Coast Guard instructions.
+
+**Is it on Android?** Not yet: for now it is for iPhone and Apple Watch.
+
+Before you go: Delta Maps is an aid to help you find your way. It does not replace nautical charts, waterway signs or Argentine Coast Guard (Prefectura Naval) instructions. It does not know depths, bridges or obstacles. Río de la Plata routes are for guidance only: always stay within the marked channels and carry a nautical chart. You decide where to go.
+
+Map data from OpenStreetMap. River levels from Argentina's Instituto Nacional del Agua (INA). The app is in Spanish.
+
+## Marea Delta (castellano)
+
+Marea Delta te muestra la altura del río en tu zona del Delta del Paraná, el pronóstico hora por hora y el horario de la próxima creciente y bajante. Si el pronóstico marca que el agua va a pasar la altura que elegís, te avisa.
+
+Página: https://sscg.tech/marea/
+Descarga: https://apps.apple.com/app/id6829074315
+Para: iOS 18 o posterior (iPhone), iPadOS 18 o posterior (iPad) y watchOS 10 o posterior (Apple Watch)
+Zona: Delta del Paraná (Argentina), de Rosario a Buenos Aires, más La Plata, Gualeguaychú y, en Uruguay, Nueva Palmira y Colonia
+
+Precio: La descarga es gratis y los primeros 7 días son gratis y completos, sin tarjeta, desde la primera vez que abrís la app. Después, en iPhone y iPad, la altura actual de una zona y las cámaras del río siguen gratis; el resto es con Marea Delta Pro: US$1,99 por mes o US$14,99 por año (o su equivalente en tu moneda). Se renueva sola hasta que la canceles. Si pagás la suscripción de Delta Maps Pro, Marea Delta Pro ya está incluida (la prueba gratis de Delta Maps no la incluye).
+
+### Qué hace
+
+- Altura actual y pronóstico para tu zona, de las escalas que publica el INA: de Rosario a Buenos Aires, La Plata, Gualeguaychú y Nueva Palmira. Colonia se estima con Pilote Norden.
+- En el Paraná, 19 escalas más de San Lorenzo a Ituzaingó (Santa Fe, Paraná, Goya, Reconquista, Corrientes, Barranqueras y más), con sus niveles oficiales de alerta y evacuación. Son lecturas diarias de Prefectura: el INA no publica pronóstico por hora al norte de Rosario.
+- Horario y altura de la próxima creciente y bajante.
+- Donde la app muestra la altura hora por hora, la última medición oficial va al lado, con su hora. En San Fernando, Carabelas y Colonia todavía no.
+- Tarjeta «Este finde»: gráfico por día con viento y lluvia, desde el viernes y con el lunes si es feriado. La podés ocultar hasta el finde siguiente.
+- Aviso los viernes a las 18 h con cómo viene el finde (se activa en Alertas).
+- Gráficos con zoom, con el margen de error del pronóstico visible y el promedio de los últimos 30 días en casi todas las zonas.
+- Alertas 1, 3 o 6 horas antes si el pronóstico marca que el agua va a pasar la altura que elijas, aunque tengas la app cerrada. Hace falta conexión para recibir el pronóstico nuevo. La primera te la propone la app, con el próximo pico del río. Si pedís silencio de 23 a 7, el aviso te llega a las 22:45 o a las 7. Al norte de Rosario no hay pronóstico por hora: ahí avisa cuando la lectura del día pasa tu altura, no antes.
+- Todo el Delta en un mapa, con un botón que muestra dónde estás (iPhone y iPad).
+- Comparación entre zonas: en metros, en relación con su nivel de alerta o respecto de lo habitual en cada una.
+- Cámaras del río en Braga y Del Guazú – Brazo Largo. Son de la Administración General de Puertos (AGP): pueden cortarse o llegar atrasadas (iPhone y iPad).
+- Temperatura del aire (de la estación más cercana) y temperatura estimada del agua.
+- Mi amarra: guardás el agua mínima de tu amarra y te avisa antes de que el río baje de ahí.
+- Siri y Atajos: preguntale a Siri «¿Cómo está el río en Marea Delta?» y usá la altura en la app Atajos.
+- En el iPad: el inicio y el gráfico lado a lado, todas las escalas de un vistazo, modo cartelera para el mostrador de un club o una guardería y notas a mano con el Apple Pencil.
+- En el Apple Watch: la altura de tu zona, complicaciones para la esfera y las próximas 48 horas con la corona. Con wifi o datos propios, baja la información aunque el iPhone quede en casa.
+- Widgets de altura del río para la pantalla de inicio y la pantalla bloqueada, con botones para ver hoy, mañana o el finde; uno de «Dos zonas» y otro de «Este finde». En el iPad, también extra grande.
+- Cuando una alerta está cerca, podés seguir el río en la pantalla bloqueada y en la isla dinámica.
+
+### Preguntas frecuentes
+
+**¿Qué es Marea Delta?** Una app para iPhone, iPad y Apple Watch que muestra la altura del río y el pronóstico por hora en el Delta del Paraná, con alertas antes de que suba el agua.
+
+**¿Qué zonas cubre?** De Rosario a Buenos Aires, incluido el Delta del Paraná (por ejemplo Tigre), y también La Plata, Gualeguaychú y, en Uruguay, Nueva Palmira y Colonia. Son escalas que publica el INA, salvo Colonia, que la app estima con la de Pilote Norden. Además, en el Paraná, 19 escalas de San Lorenzo a Ituzaingó (Santa Fe, Paraná, Goya, Corrientes y más), con la lectura diaria de Prefectura y sus niveles de alerta y evacuación.
+
+**¿De dónde salen los datos?** Del Instituto Nacional del Agua (INA), que también publica lecturas de Prefectura Naval Argentina, la CARP, la CARU y la Red Hidrológica Nacional. Pilote Norden es de la CARP, Nueva Palmira de la CARU y Vuelta de Obligado de la Red Hidrológica Nacional. En la app, Colonia se estima con Pilote Norden. Donde el INA no publica pronóstico por hora, la app lo estima con una escala cercana cuando hay lecturas suficientes, y lo indica. El viento y la lluvia del finde son del pronóstico del Servicio Meteorológico Nacional (SMN).
+
+**¿Cuánto cuesta Marea Delta?** Los primeros 7 días son gratis y completos, sin tarjeta. Después, en iPhone y iPad, la altura actual de una zona y las cámaras del río siguen gratis; el resto es con Marea Delta Pro: US$1,99 por mes o US$14,99 por año.
+
+**¿Me avisa si viene una crecida?** Sí. Elegís una altura y la app te avisa si el pronóstico marca que el agua la va a pasar, aunque la tengas cerrada.
+
+**¿Tiene widget?** Sí: widgets para la pantalla de inicio y la pantalla bloqueada con la altura y lo que viene, uno para ver dos zonas y otro de «Este finde». Los widgets son parte de Marea Delta Pro.
+
+**¿Me avisa si baja el agua en mi amarra?** Sí, con Mi amarra: guardás el agua mínima de tu amarra y la app te avisa antes de que el río baje de ahí.
+
+**¿Puedo preguntarle a Siri cómo está el río?** Sí. Preguntale a Siri «¿Cómo está el río en Marea Delta?». También podés usar la altura en la app Atajos.
+
+**¿Dónde veo la altura del río en San Fernando o en Tigre?** En Marea Delta elegís tu zona y ves la altura de ahora, el pronóstico por hora y el horario de la próxima creciente y bajante. En San Fernando el pronóstico por hora es del INA; en Tigre el INA publica una lectura por día y la app estima la curva con la escala de San Fernando. Arriba, en esta página, podés ver el pronóstico del INA para San Fernando sin instalar nada.
+
+**¿Cuál es la altura normal del río en San Fernando?** En promedio, 1,08 m, y nueve de cada diez veces está entre 0,30 y 2 m (datos del INA, 2011 a 2026). El nivel oficial de alerta es 3,00 m y el de evacuación, 3,50 m. Vale solo para la escala de San Fernando: cada una mide desde su propio cero. En Tigre, la alerta es 3,30 m y la evacuación, 3,80 m.
+
+**¿Se puede usar gratis?** Sí. Después de los 7 días de prueba, en iPhone y iPad la altura actual de una zona y las cámaras del río siguen gratis, sin suscripción. El pronóstico por hora, las alertas, el mapa, los widgets, el reloj y Siri son de Marea Delta Pro.
+
+**¿Cómo va a estar el río el fin de semana?** La tarjeta «Este finde» muestra un gráfico por día con la altura más alta y la más baja, viento y lluvia, desde el viernes y con el lunes si es feriado. Si lo activás en Alertas, te avisa los viernes a las 18 h. También hay un widget «Este finde».
+
+**¿Tiene cámaras del río?** Sí, en iPhone y iPad, y son gratis. Cámaras del río en Braga y Del Guazú – Brazo Largo. Son de la Administración General de Puertos (AGP): pueden cortarse o llegar atrasadas.
+
+**¿Funciona en iPad y Apple Watch?** Sí. Es para iPhone y iPad con iOS o iPadOS 18 o posterior, y para Apple Watch con watchOS 10 o posterior. La misma suscripción vale en los tres con la misma cuenta de Apple.
+
+**¿En qué se diferencia de Delta Maps?** Marea Delta es para saber cuánto sube o baja el río. Delta Maps es el mapa para navegar y llegar por agua. La suscripción paga de Delta Maps Pro incluye Marea Delta Pro.
+
+Marea Delta es una app independiente: no está asociada al INA, al SMN, a AGP ni a ningún organismo oficial. No reemplaza las cartas náuticas ni los avisos de Prefectura. Ante alertas oficiales, seguí siempre las indicaciones de las autoridades.
+
+Datos del río: información pública del Instituto Nacional del Agua (INA), que también publica lecturas de Prefectura Naval Argentina, la CARP, la CARU y la Red Hidrológica Nacional. El viento y la lluvia del finde son del pronóstico del Servicio Meteorológico Nacional (SMN). Las cámaras son de la Administración General de Puertos (AGP). Ubicación de las escalas: INA y © colaboradores de OpenStreetMap.
+
+## Marea Delta (English)
+
+Marea Delta shows the river level in your area of the Paraná Delta (Argentina), the hourly forecast and the time of the next high and low water. If the forecast says the water will go past the level you choose, it alerts you.
+
+Page: https://sscg.tech/en/marea/
+Download: https://apps.apple.com/app/id6829074315
+For: iOS 18 or later (iPhone), iPadOS 18 or later (iPad) and watchOS 10 or later (Apple Watch)
+Area: Paraná Delta (Argentina), from Rosario to Buenos Aires, plus La Plata, Gualeguaychú and, in Uruguay, Nueva Palmira and Colonia
+
+Price: The download is free and the first 7 days are free and complete, no card needed, from the first time you open the app. After that, on iPhone and iPad, the current level for one area and the river cameras stay free; everything else needs Marea Delta Pro: US$1.99 a month or US$14.99 a year (or the equivalent in your currency). It renews automatically until you cancel. If you pay for a Delta Maps Pro subscription, Marea Delta Pro is already included (the Delta Maps free trial does not include it).
+
+### What it does
+
+- Current level and forecast for your area, from the gauges INA publishes: from Rosario to Buenos Aires, La Plata, Gualeguaychú and Nueva Palmira. Colonia is estimated from Pilote Norden.
+- On the Paraná, 19 more gauges from San Lorenzo to Ituzaingó (Santa Fe, Paraná, Goya, Reconquista, Corrientes, Barranqueras and more), with their official alert and evacuation levels. They are daily Coast Guard (Prefectura) readings: INA publishes no hourly forecast north of Rosario.
+- Time and height of the next high and low water.
+- Wherever the app shows the level hour by hour, the latest official reading is next to it, with its time. Not yet on San Fernando, Carabelas and Colonia.
+- “This weekend” card: a chart per day with wind and rain, from Friday on and including Monday if it is a holiday. You can hide it until the next weekend.
+- Friday alert at 6 p.m. with the weekend outlook (turn it on in Alerts).
+- Zoomable charts with the forecast's error margin and, in most areas, the 30-day average.
+- Alerts 1, 3 or 6 hours ahead if the forecast says the water will go past the level you choose, even with the app closed. A connection is needed to get new forecasts. The app suggests your first one, based on the river's next peak. If you turn off alerts from 11 p.m. to 7 a.m., you get them at 10:45 p.m. or at 7 a.m. North of Rosario there is no hourly forecast: there, it alerts you when the daily reading passes your level, not before.
+- The whole Delta on a map, with a button that shows where you are (iPhone and iPad).
+- Comparison between areas: in meters, relative to their alert level or to what is usual for each one.
+- River cameras at Braga and Del Guazú – Brazo Largo. They belong to Argentina's port administration (AGP) and may go offline or run behind (iPhone and iPad).
+- Air temperature (from the nearest station) and estimated water temperature.
+- My mooring (Mi amarra): save the minimum water your mooring needs and it alerts you before the river drops below it.
+- Siri and Shortcuts: ask Siri about the river in Marea Delta and use the level in the Shortcuts app.
+- On iPad: home and chart side by side, every gauge at a glance, a display mode for the front desk of a club or marina and handwritten notes with Apple Pencil.
+- On Apple Watch: your area's level, watch face complications and the next 48 hours with the Digital Crown. With Wi-Fi or its own cellular data, it updates even if the iPhone stays at home.
+- River level widgets for the Home Screen and Lock Screen, with buttons for today, tomorrow or the weekend; one for “Two areas” and one for “This weekend”. On iPad, also extra large.
+- When an alert is close, you can follow the river on the Lock Screen and in the Dynamic Island.
+
+### Frequently asked questions
+
+**What is Marea Delta?** An iPhone, iPad and Apple Watch app that shows the river level and hourly forecast in the Paraná Delta (Argentina), with alerts before the water rises.
+
+**Which areas does it cover?** From Rosario to Buenos Aires, including the Paraná Delta (for example Tigre), plus La Plata, Gualeguaychú and, in Uruguay, Nueva Palmira and Colonia. These are gauges INA publishes, except Colonia, which the app estimates from the Pilote Norden gauge. Also, on the Paraná, 19 gauges from San Lorenzo to Ituzaingó (Santa Fe, Paraná, Goya, Corrientes and more), with the daily Coast Guard (Prefectura) reading and their alert and evacuation levels.
+
+**Where does the data come from?** From Argentina's Instituto Nacional del Agua (INA), which also publishes readings from the Coast Guard (Prefectura Naval), CARP, CARU and the National Hydrological Network. Pilote Norden belongs to CARP, Nueva Palmira to CARU and Vuelta de Obligado to the National Hydrological Network. In the app, Colonia is estimated from Pilote Norden. Where INA doesn't publish an hourly forecast, the app estimates it from a nearby gauge when there are enough readings, and says so. Weekend wind and rain come from the forecast by Argentina's National Weather Service (SMN).
+
+**How much does Marea Delta cost?** The first 7 days are free and complete, no card needed. After that, on iPhone and iPad, the current level for one area and the river cameras stay free; everything else needs Marea Delta Pro: US$1.99 a month or US$14.99 a year.
+
+**Will it warn me about a flood?** Yes. You choose a level and the app alerts you if the forecast says the water will pass it, even with the app closed.
+
+**Does it have a widget?** Yes: Home Screen and Lock Screen widgets with the current level and what is coming, one for two areas and a “This weekend” one. Widgets are part of Marea Delta Pro.
+
+**Will it warn me if the water drops at my mooring?** Yes, with My mooring (Mi amarra): you save the minimum water your mooring needs and the app alerts you before the river drops below it.
+
+**Can I ask Siri about the river?** Yes. You can ask Siri about the river in Marea Delta, and use the level in the Shortcuts app.
+
+**Where can I see the river level in San Fernando or Tigre?** In Marea Delta you pick your area and see the current level, the hourly forecast and the time of the next high and low water. In San Fernando the hourly forecast comes from INA; in Tigre INA publishes one reading a day and the app estimates the curve from the San Fernando gauge. At the top of this page you can see INA's forecast for San Fernando without installing anything.
+
+**What is the normal river level in San Fernando?** On average, 1.08 m, and nine times out of ten it is between 0.30 and 2 m (INA data, 2011 to 2026). The official alert level is 3.00 m and the evacuation level is 3.50 m. This applies only to the San Fernando gauge: each one measures from its own zero. In Tigre, alert is 3.30 m and evacuation is 3.80 m.
+
+**Can I use it for free?** Yes. After the 7-day trial, on iPhone and iPad the current level for one area and the river cameras stay free, with no subscription. The hourly forecast, alerts, map, widgets, watch app and Siri are part of Marea Delta Pro.
+
+**What will the river be like this weekend?** The “This weekend” card shows a chart per day with the highest and lowest level, wind and rain, from Friday on and including Monday if it is a holiday. If you turn it on in Alerts, it notifies you on Fridays at 6 p.m. There is also a “This weekend” widget.
+
+**Does it have river cameras?** Yes, on iPhone and iPad, and they are free. River cameras at Braga and Del Guazú – Brazo Largo. They belong to Argentina's port administration (AGP) and may go offline or run behind.
+
+**Does it work on iPad and Apple Watch?** Yes. It is for iPhone and iPad with iOS or iPadOS 18 or later, and for Apple Watch with watchOS 10 or later. The same subscription works on all three with the same Apple Account.
+
+**How is it different from Delta Maps?** Marea Delta tells you how much the river rises or falls. Delta Maps is the map for boating and getting there by water. The paid Delta Maps Pro subscription includes Marea Delta Pro.
+
+Marea Delta is an independent app: it is not affiliated with INA, SMN, AGP or any official agency. It does not replace nautical charts or Coast Guard notices. When there are official alerts, always follow the authorities' instructions.
+
+River data: public information from Argentina's Instituto Nacional del Agua (INA), which also publishes readings from the Coast Guard (Prefectura Naval), CARP, CARU and the National Hydrological Network. Weekend wind and rain come from the forecast by Argentina's National Weather Service (SMN). The cameras belong to the port administration (AGP). Gauge locations: INA and © OpenStreetMap contributors.

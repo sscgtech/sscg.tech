@@ -1,12 +1,8 @@
 (()=>{const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
-let en=false;const L=(a,b)=>en?b:a;
-const poner=v=>{en=v;document.documentElement.lang=v?'en':'es';
- $$('[data-en-label]').forEach(e=>{e.dataset.esLabel??=e.getAttribute('aria-label');e.setAttribute('aria-label',v?e.dataset.enLabel:e.dataset.esLabel)});
- $$('[data-en-alt]').forEach(e=>{e.dataset.esAlt??=e.alt;e.alt=v?e.dataset.enAlt:e.dataset.esAlt});
- const b=$('.nav__l');b.textContent=v?'Español':'English';b.lang=v?'es':'en';b.setAttribute('aria-label',v?'Cambiar a español':'Switch to English');
- document.title=v?'Delta Maps · Boating map and GPS for the Paraná Delta, Colonia and Carmelo':'Delta Maps · Mapa y GPS para lancha en el Delta del Paraná, Colonia y Carmelo';
- calcular()};
-$('.nav__l').onclick=()=>{poner(!en);try{localStorage.setItem('sscg-lang',en?'en':'es')}catch{}};
+// idioma: cada uno tiene su dirección (/deltamaps/ y /en/deltamaps/). Quien ya eligió inglés sigue en inglés; nadie más cambia solo.
+const en=document.documentElement.lang==='en',L=(a,b)=>en?b:a;
+{const q=new URLSearchParams(location.search).get('lang');let g=q;if(q!=='es'&&q!=='en')try{g=localStorage.getItem('sscg-lang')}catch{}if(!en&&g==='en')location.replace('/en/deltamaps/'+location.hash);
+$('.nav__l').addEventListener('click',()=>{try{localStorage.setItem('sscg-lang',en?'es':'en')}catch{}})}
 
 const vid=$('.dh__v');if(quieto){vid.removeAttribute('autoplay');vid.pause()}else new IntersectionObserver(([e])=>e.isIntersecting?vid.play().catch(()=>{}):vid.pause()).observe(vid);
 
@@ -31,4 +27,4 @@ const gm=$('.giro b');if(!quieto){let m=1200;setInterval(()=>{m=m<=100?1200:m-50
 
 const E=$$('[data-e]>*');E.forEach(e=>{e.classList.add('e');e.style.setProperty('--d',Math.min([...e.parentNode.children].indexOf(e),5)*75+'ms')});
 const io=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting){e.target.classList.add('v');io.unobserve(e.target)}}),{rootMargin:'0px 0px 30px 0px'});E.forEach(e=>io.observe(e));
-let g=new URLSearchParams(location.search).get('lang');if(g!=='es'&&g!=='en')try{g=localStorage.getItem('sscg-lang')}catch{}poner(g==='es'||g==='en'?g==='en':!/^es/i.test(navigator.language||'es'))})();
+calcular()})();

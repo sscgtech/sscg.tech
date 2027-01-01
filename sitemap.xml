@@ -1,12 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://sscg.tech/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://sscg.tech/deltamaps/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://sscg.tech/marea/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://sscg.tech/ropelab/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://sscg.tech/suplemento/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://sscg.tech/lapso/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://sscg.tech/express-gestures/</loc><lastmod>2026-12-15</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://sscg.tech/</loc><lastmod>2027-01-01</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://sscg.tech/"/><xhtml:link rel="alternate" hreflang="en" href="https://sscg.tech/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://sscg.tech/"/></url>
+  <url><loc>https://sscg.tech/deltamaps/</loc><lastmod>2027-01-01</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://sscg.tech/deltamaps/"/><xhtml:link rel="alternate" hreflang="en" href="https://sscg.tech/en/deltamaps/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://sscg.tech/deltamaps/"/></url>
+  <url><loc>https://sscg.tech/marea/</loc><lastmod>2027-01-01</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://sscg.tech/marea/"/><xhtml:link rel="alternate" hreflang="en" href="https://sscg.tech/en/marea/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://sscg.tech/marea/"/></url>
+  <url><loc>https://sscg.tech/ropelab/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://sscg.tech/suplemento/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://sscg.tech/lapso/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://sscg.tech/express-gestures/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://sscg.tech/express-switch/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://sscg.tech/en/</loc><lastmod>2027-01-01</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://sscg.tech/"/><xhtml:link rel="alternate" hreflang="en" href="https://sscg.tech/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://sscg.tech/"/></url>
+  <url><loc>https://sscg.tech/en/deltamaps/</loc><lastmod>2027-01-01</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://sscg.tech/deltamaps/"/><xhtml:link rel="alternate" hreflang="en" href="https://sscg.tech/en/deltamaps/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://sscg.tech/deltamaps/"/></url>
+  <url><loc>https://sscg.tech/en/marea/</loc><lastmod>2027-01-01</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://sscg.tech/marea/"/><xhtml:link rel="alternate" hreflang="en" href="https://sscg.tech/en/marea/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://sscg.tech/marea/"/></url>
+  <url><loc>https://sscg.tech/instalar/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://sscg.tech/soporte/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://sscg.tech/terminos/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://sscg.tech/deltamaps/privacidad/</loc><lastmod>2026-12-22</lastmod></url>
@@ -14,6 +19,6 @@
   <url><loc>https://sscg.tech/lapso/privacidad/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://sscg.tech/ropelab/privacidad/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://sscg.tech/suplemento/privacidad/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://sscg.tech/mi-suplemento/puntos/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://sscg.tech/snowbuddy/privacidad/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://sscg.tech/mi-suplemento/puntos/</loc><lastmod>2026-12-28</lastmod></url>
 </urlset>

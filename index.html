@@ -4,8 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>SSCG · Apps para iPhone, Apple Watch y Mac</title>
-<meta name="description" content="SSCG hace apps para iPhone, Apple Watch y Mac: Delta Maps y Marea Delta para el Delta del Paraná, Lapso y ROPE LAB para entrenar, Mi Suplemento para tus suplementos y Express Gestures para Mac.">
+<meta name="description" content="SSCG hace apps para iPhone, Apple Watch y Mac: Delta Maps y Marea Delta para el Delta del Paraná, Lapso y ROPE LAB para entrenar, Mi Suplemento para tus suplementos, y Express Gestures y Express Switch para Mac.">
 <link rel="canonical" href="https://sscg.tech/">
+<link rel="alternate" hreflang="es" href="https://sscg.tech/">
+<link rel="alternate" hreflang="en" href="https://sscg.tech/en/">
+<link rel="alternate" hreflang="x-default" href="https://sscg.tech/">
 <meta name="theme-color" content="#0D1117">
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="assets/marca/sscg-icono-oscuro.svg">
@@ -22,7 +25,7 @@
 <link rel="preload" href="assets/fuentes/Archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/rio/lancha.jpg" as="image">
 <script>document.documentElement.classList.add('js')</script>
-<link rel="stylesheet" href="portada.css?v=2">
+<link rel="stylesheet" href="portada.css?v=3">
 <!-- seo:inicio -->
 <script type="application/ld+json">
 {
@@ -34,6 +37,10 @@
    "url": "https://sscg.tech/",
    "email": "sscg.tech@gmail.com",
    "logo": "https://sscg.tech/assets/marca/sscg-icono-oscuro-1024.png",
+   "sameAs": [
+    "https://www.instagram.com/sscg.apps/",
+    "https://www.tiktok.com/@sscg.tech"
+   ],
    "@id": "https://sscg.tech/#org",
    "description": "SSCG hace apps para iPhone, Apple Watch y Mac que se usan en movimiento: entrenando, navegando el Delta del Paraná o esquiando."
   },
@@ -89,6 +96,12 @@
      "position": 6,
      "url": "https://sscg.tech/express-gestures/",
      "name": "Express Gestures"
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "url": "https://sscg.tech/express-switch/",
+     "name": "Express Switch"
     }
    ]
   }
@@ -100,8 +113,8 @@
 <body>
 <header class="nav">
   <a class="nav__m" href="./" aria-label="SSCG"><img src="assets/marca/sscg-logo-oscuro.svg" alt="SSCG" width="125" height="26"></a>
-  <nav aria-label="SSCG"><a href="#marea" data-en="Apps">Apps</a><a href="soporte/" data-en="Support">Soporte</a><a href="mailto:sscg.tech@gmail.com" data-en="Contact">Contacto</a></nav>
-  <button class="nav__l" type="button" lang="en" aria-label="Switch to English">English</button>
+  <nav aria-label="SSCG"><a href="#marea" data-en="Apps">Apps</a><a href="soporte/?lang=es" data-en="Support">Soporte</a><a href="mailto:sscg.tech@gmail.com" data-en="Contact">Contacto</a></nav>
+  <a class="nav__l" href="/en/" hreflang="en" lang="en" aria-label="Switch to English">English</a>
 </header>
 <main>
 
@@ -175,14 +188,15 @@
 </section>
 
 <section class="mas-apps" aria-labelledby="ma-h">
-  <h2 id="ma-h" data-en="And three more">Y tres más</h2>
+  <h2 id="ma-h" data-en="And four more">Y cuatro más</h2>
   <article class="fila fila--su" id="suplemento"><h3>Mi Suplemento</h3><div><p data-en="A reminder for every dose, and a heads-up when the jar is running out. Free.">Un aviso a la hora de cada toma, y otro cuando el pote se está por terminar. Gratis.</p><a class="btn btn--n" href="suplemento/" data-en="See the app">Ver la app</a></div><img src="assets/cap/su-hoy-es.webp" data-en-src="assets/cap/su-hoy-en.webp" width="520" height="1127" loading="lazy" alt="Las tomas del día en Mi Suplemento" data-en-alt="Today's doses in Mi Suplemento"></article>
   <article class="fila fila--eg" id="expressgestures"><h3>Express Gestures</h3><div><p data-en="For Mac. Three- and four-finger gestures, and one app on every F key. Free.">Para Mac. Gestos de tres y cuatro dedos, y una app en cada tecla F. Gratis.</p><a class="btn" href="express-gestures/" data-en="See the app">Ver la app</a></div><div class="pad" data-ui aria-hidden="true"><i></i><i></i><i></i></div></article>
+  <article class="fila fila--sw" id="expressswitch"><h3>Express Switch</h3><div><p data-en="For Mac. ⌥Tab switches between windows, not apps, with a thumbnail of each one. Free.">Para Mac. ⌥Tab cambia entre ventanas, no entre apps, con la miniatura de cada una. Gratis.</p><a class="btn" href="express-switch/" data-en="See the app">Ver la app</a></div><div class="vent" data-ui aria-hidden="true"><i></i><i></i><i></i><i></i></div></article>
   <article class="fila fila--sb" id="snowbuddy"><h3>Snow Buddy</h3><div><p data-en="Where everyone is on the mountain, and when to head back before the lifts close. Not on the App Store yet.">Dónde está cada uno en la montaña, y cuándo volver antes de que cierren los medios. Todavía no está en el App Store.</p></div><img src="assets/cap/sb-mapa-es.webp" data-en-src="assets/cap/sb-mapa-en.webp" width="520" height="1130" loading="lazy" alt="El grupo en el mapa de pistas de Snow Buddy" data-en-alt="The group on the Snow Buddy trail map"></article>
 </section>
 
 <section class="cta" aria-labelledby="cta-h"><a href="instalar/"><h2 id="cta-h" data-en="Get them">Bajalas</h2><p data-en="All of them on one page, each with its download.">Todas en una página, cada una con su descarga.</p><svg viewBox="0 0 48 48" width="56" height="56" aria-hidden="true"><path d="M10 38 38 10M14 10h24v24" fill="none" stroke="currentColor" stroke-width="5"/></svg></a></section>
 </main>
-<footer class="pie"><p data-en="SSCG makes apps in Argentina.">SSCG hace apps en Argentina.</p><nav aria-label="Legal"><a href="soporte/" data-en="Support">Soporte</a><a href="terminos/" data-en="Terms">Términos</a><a href="mailto:sscg.tech@gmail.com">sscg.tech@gmail.com</a></nav><p>© 2026 SSCG LLC</p></footer>
-<script src="portada.js" defer></script>
+<footer class="pie"><p data-en="SSCG makes apps in Argentina.">SSCG hace apps en Argentina.</p><nav aria-label="Legal"><a href="soporte/?lang=es" data-en="Support">Soporte</a><a href="terminos/?lang=es" data-en="Terms">Términos</a><a href="mailto:sscg.tech@gmail.com">sscg.tech@gmail.com</a></nav><p>© 2026 SSCG LLC</p></footer>
+<script src="portada.js?v=2" defer></script>
 </body></html>

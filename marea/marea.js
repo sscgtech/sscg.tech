@@ -1,14 +1,8 @@
 (()=>{const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
-// idioma: misma clave que el resto del sitio
-let en=false;const L=(a,b)=>en?b:a;
-const poner=v=>{en=v;document.documentElement.lang=v?'en':'es';
- $$('[data-en-src]').forEach(e=>{e.dataset.esSrc??=e.getAttribute('src');e.src=v?e.dataset.enSrc:e.dataset.esSrc});
- $$('[data-en-label]').forEach(e=>{e.dataset.esLabel??=e.getAttribute('aria-label');e.setAttribute('aria-label',v?e.dataset.enLabel:e.dataset.esLabel)});
- $$('[data-en-alt]').forEach(e=>{e.dataset.esAlt??=e.alt;e.alt=v?e.dataset.enAlt:e.dataset.esAlt});
- const b=$('.nav__l');b.textContent=v?'Español':'English';b.lang=v?'es':'en';b.setAttribute('aria-label',v?'Cambiar a español':'Switch to English');
- document.title=v?'Marea Delta · River level and hourly forecast in the Paraná Delta':'Marea Delta · Altura del río y pronóstico por hora en el Delta del Paraná';
- pintarVivo();dibujar()};
-$('.nav__l').onclick=()=>{poner(!en);try{localStorage.setItem('sscg-lang',en?'en':'es')}catch{}};
+// idioma: cada uno tiene su dirección (/marea/ y /en/marea/). Quien ya eligió inglés sigue en inglés; nadie más cambia solo.
+const en=document.documentElement.lang==='en',L=(a,b)=>en?b:a;
+{const q=new URLSearchParams(location.search).get('lang');let g=q;if(q!=='es'&&q!=='en')try{g=localStorage.getItem('sscg-lang')}catch{}if(!en&&g==='en')location.replace('/en/marea/'+location.hash);
+$('.nav__l').addEventListener('click',()=>{try{localStorage.setItem('sscg-lang',en?'es':'en')}catch{}})}
 
 // video de arriba: quieto si el sistema pide menos movimiento, y pausado fuera de pantalla
 const vid=$('.mh__f');if(quieto){vid.removeAttribute('autoplay');vid.pause()}else new IntersectionObserver(([e])=>e.isIntersecting?vid.play().catch(()=>{}):vid.pause()).observe(vid);
@@ -24,7 +18,7 @@ const dia=t=>{const k=x=>Math.floor((x-3*36e5)/864e5),n=k(t)-k(Date.now());if(n=
 const pintarVivo=()=>{if(!S)return;const h=enSerie(S,Date.now()),d=enSerie(S,Date.now()+36e5)-h,c=Math.round(Math.abs(d)*100);
  $('.vivo').hidden=false;$('.vivo b').textContent=num(h)+' m';
  const m=c<2?L('casi no se mueve','holding steady'):d>0?L(`subiendo ${c} cm por hora`,`rising ${c} cm an hour`):L(`bajando ${c} cm por hora`,`falling ${c} cm an hour`);
- $('.vivo span').textContent=L(`Ahora en San Fernando, ${m}. Cálculo del INA, en vivo.`,`San Fernando right now, ${m}. Live estimate from INA.`)};
+ $('.vivo span').textContent=L(`Ahora en San Fernando, ${m}. Cálculo del INA, en vivo. Lo normal ahí: 1,08 m de promedio.`,`San Fernando right now, ${m}. Live estimate from INA. Normal there: 1.08 m on average.`)};
 
 // el gráfico: próximas 48 horas y tu altura
 const svg=$('.graf svg'),mano=$('.graf__mano'),res=$('.alt__r');let tu=null,y0=0,y1=3;
@@ -72,4 +66,4 @@ new IntersectionObserver(async([e],o)=>{if(!e.isIntersecting)return;o.disconnect
 const E=$$('[data-e]>*');E.forEach(e=>{e.classList.add('e');e.style.setProperty('--d',Math.min([...e.parentNode.children].indexOf(e),5)*75+'ms')});
 const io=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting){e.target.classList.add('v');io.unobserve(e.target)}}),{rootMargin:'0px 0px 30px 0px'});E.forEach(e=>io.observe(e));
 
-let g=new URLSearchParams(location.search).get('lang');if(g!=='es'&&g!=='en')try{g=localStorage.getItem('sscg-lang')}catch{}poner(g==='es'||g==='en'?g==='en':!/^es/i.test(navigator.language||'es'))})();
+pintarVivo();dibujar()})();

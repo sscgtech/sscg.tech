@@ -1,12 +1,8 @@
 (()=>{const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
-// idioma
-let en=false;const L=(a,b)=>en?b:a;
-const poner=v=>{en=v;document.documentElement.lang=v?'en':'es';
- $$('[data-en]').forEach(e=>{e.dataset.es??=e.textContent;e.textContent=v?e.dataset.en:e.dataset.es});
- for(const[a,d]of[['aria-label','enLabel'],['alt','enAlt'],['src','enSrc']])$$(`[data-${d.replace(/[A-Z]/g,c=>'-'+c.toLowerCase())}]`).forEach(e=>{const k='es'+d.slice(2);e.dataset[k]??=e.getAttribute(a);e.setAttribute(a,v?e.dataset[d]:e.dataset[k])});
- const b=$('.nav__l');b.textContent=v?'Español':'English';b.lang=v?'es':'en';b.setAttribute('aria-label',v?'Cambiar a español':'Switch to English');
- document.title=v?'SSCG · Apps for iPhone, Apple Watch and Mac':'SSCG · Apps para iPhone, Apple Watch y Mac';pintarRio();medir()};
-$('.nav__l').onclick=()=>{poner(!en);try{localStorage.setItem('sscg-lang',en?'en':'es')}catch{}};
+// idioma: cada uno tiene su dirección (/ y /en/). Quien ya eligió inglés sigue en inglés; nadie más cambia solo.
+const en=document.documentElement.lang==='en',L=(a,b)=>en?b:a;
+{const q=new URLSearchParams(location.search).get('lang');let g=q;if(q!=='es'&&q!=='en')try{g=localStorage.getItem('sscg-lang')}catch{}if(!en&&g==='en')location.replace('/en/'+location.hash);
+$('.nav__l').addEventListener('click',()=>{try{localStorage.setItem('sscg-lang',en?'es':'en')}catch{}})}
 // video
 const v=$('.hero__v');if(quieto){v.removeAttribute('autoplay');v.pause()}else new IntersectionObserver(([e])=>e.isIntersecting?v.play().catch(()=>{}):v.pause()).observe(v);
 // muelle: se mueve solo una vez y después manda el dedo
@@ -14,7 +10,7 @@ const cmp=$('.cmp'),r=$('.cmp__r');let tocado=false;const x=n=>{cmp.style.setPro
 r.addEventListener('input',()=>{tocado=true;x(+r.value)});r.addEventListener('pointerdown',()=>tocado=true);
 if(!quieto)new IntersectionObserver(([e],o)=>{if(!e.isIntersecting)return;o.disconnect();const t0=performance.now();(function f(t){if(tocado)return;const p=Math.min((t-t0)/3400,1);x(50+34*Math.sin(p*Math.PI*2)*(1-p*.35)*-1);if(p<1)requestAnimationFrame(f);else x(50)})(t0)},{threshold:.55}).observe(cmp);
 // río en vivo (INA, San Fernando)
-let rio;const pintarRio=()=>{if(!rio)return;$('.vivo').hidden=false;$('.vivo__n').textContent=rio.h.toFixed(2).replace('.',en?'.':',')+' m';const c=Math.round(Math.abs(rio.d)*100);const m=c<2?L('casi no se mueve','holding steady'):rio.d>0?L('subiendo','rising'):L('bajando','falling');$('.vivo__t').textContent=L(`Ahora en San Fernando, ${m}. Cálculo del INA, en vivo.`,`San Fernando right now, ${m}. Live estimate from INA.`)};
+let rio;const pintarRio=()=>{if(!rio)return;$('.vivo').hidden=false;$('.vivo__n').textContent=rio.h.toFixed(2).replace('.',en?'.':',')+' m';const c=Math.round(Math.abs(rio.d)*100);const m=c<2?L('casi no se mueve','holding steady'):rio.d>0?L('subiendo','rising'):L('bajando','falling');$('.vivo__t').textContent=L(`Ahora en San Fernando, ${m}. Cálculo del INA, en vivo. Lo normal ahí: 1,08 m de promedio.`,`San Fernando right now, ${m}. Live estimate from INA. Normal there: 1.08 m on average.`)};
 new IntersectionObserver(async([e],o)=>{if(!e.isIntersecting)return;o.disconnect();try{const j=await(await fetch('https://alerta.ina.gob.ar/a5/sim/calibrados/432/corridas/last?series_id=26202&includeProno=true&group_by_qualifier=true',{signal:AbortSignal.timeout?.(12000)})).json();
  const s=j.series.find(s=>s.qualifier==='main').pronosticos.map(p=>Array.isArray(p)?[+new Date(p[0]),+p[2]]:[+new Date(p.timestart),+p.valor]).sort((a,b)=>a[0]-b[0]);
  const a=t=>{const i=s.findIndex(p=>p[0]>t);if(i<1)return NaN;const[p,q]=[s[i-1],s[i]];return p[1]+(q[1]-p[1])*(t-p[0])/(q[0]-p[0])},n=Date.now(),h=a(n),d=a(n+36e5)-h;
@@ -36,5 +32,4 @@ if(quieto)rn.textContent=15;else new IntersectionObserver(([e])=>{const s=e.isIn
 const E=$$('.md__c>*,.dm__c>*,.giro,.lp__c>*,.lp__p,.rl__c>*,.mas-apps>h2,.fila>*,.cta h2,.cta p');E.forEach(e=>{if(e.matches('.vivo'))return;e.classList.add('e');e.style.setProperty('--d',Math.min([...e.parentNode.children].indexOf(e),5)*75+'ms')});
 const io=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting){e.target.classList.add('v');io.unobserve(e.target)}}),{rootMargin:'0px 0px 30px 0px'});E.forEach(e=>io.observe(e));
 addEventListener('scroll',medir,{passive:true});addEventListener('resize',medir);
-// la misma clave y las mismas reglas que assets/sscg.js, para que el idioma se mantenga al navegar
-let g=new URLSearchParams(location.search).get('lang');if(g!=='es'&&g!=='en')try{g=localStorage.getItem('sscg-lang')}catch{}poner(g==='es'||g==='en'?g==='en':!/^es/i.test(navigator.language||'es'))})();
+medir()})();
